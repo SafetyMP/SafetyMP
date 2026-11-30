@@ -87,7 +87,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 **Who would fund it?** The finance partner can compare the workbook, a draft register and a parallel billing pilot. Count review time and corrections on the same projects.
 
-The standalone case uses synthetic records and runs in the browser. The GitHub Pages deployment is pending verification. To exercise a signed-in billing transaction against PostgreSQL, follow the [local setup](https://github.com/SafetyMP/Professional-Service-Automation#quick-start).
+The standalone case uses synthetic records and runs in the browser. To exercise a signed-in billing transaction against PostgreSQL, follow the [local setup](https://github.com/SafetyMP/Professional-Service-Automation#quick-start).
 
 ## Tracking a specialist’s reply
 
