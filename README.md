@@ -10,7 +10,7 @@ What interests me about AI is not simply automating existing work, but reconside
 
 ## Explore the portfolio
 
-The field guide covers 12 interactive cases and 1 archived written case. [How Lean checks coverage](formal/README.md)
+The field guide covers 12 interactive cases and 1 archived written case. [How Lean checks coverage](formal/README.md) · [Lean checks by project](docs/lean-coverage.md)
 
 Start with the business decision, then follow the evidence into the implementation. The [demo field guide](docs/demo-field-guide.md) connects operational scenarios to the underlying technical work.
 
