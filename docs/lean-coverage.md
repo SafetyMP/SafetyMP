@@ -1,6 +1,6 @@
 # Lean coverage across the SafetyMP portfolio
 
-Review snapshot, December 8, 2026. GitHub listed 14 public repositories. The 13 active repositories have draft changes. The archived Corporate/Site Harness has a local port. Each entry identifies the behavior checked and the evidence a reviewer still needs for a broader claim.
+Review snapshot, December 8, 2026. GitHub listed 14 public repositories. The table links the Lean integration review for each of the 13 active repositories. The archived Corporate/Site Harness has a local port. Each entry identifies the behavior checked and the evidence a reviewer still needs for a broader claim.
 
 | Project and review | Where Lean changes the project | What still needs separate evidence |
 | --- | --- | --- |
@@ -19,4 +19,4 @@ Review snapshot, December 8, 2026. GitHub listed 14 public repositories. The 13 
 | [SafetyMP profile #13](https://github.com/SafetyMP/SafetyMP/pull/13) | Lean checks the actual guide against the public repository inventory, including duplicate and missing cases. CI also checks source references, local previews and expected demo destinations. | Availability of remote links, rendered behavior and business outcomes. |
 | [Corporate/Site Harness, archived](https://github.com/SafetyMP/corporate-site-harness) | In the local port, the Python CLI uses Lean-generated evidence requirements for passing gates. Strict corporate acceptance requires independent review and successful executable evidence. | Integrity of the evidence itself, digest collection and authentication of human approvals. The archived upstream retains its published implementation. |
 
-A generated table puts the checked policy on the execution path. Its proof applies to the stated input model. Host parsing, number representations, identities, external systems and the code generator can introduce their own errors. A build-time trace check instead inspects outputs from the implementation and establishes coverage for the specific scenarios it enumerates. Each draft links its proof, its integration point and the commands used to test the boundary.
+A generated table puts the checked policy on the execution path. Its proof applies to the stated input model. Host parsing, number representations, identities, external systems and the code generator can introduce their own errors. A build-time trace check instead inspects outputs from the implementation and establishes coverage for the specific scenarios it enumerates. Each pull request links its proof, its integration point and the commands used to test the boundary.
