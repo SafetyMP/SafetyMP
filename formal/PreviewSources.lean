@@ -56,8 +56,19 @@ private def samplePair (repo : String) := s!"https://github.com/SafetyMP/{repo}/
   samplePair "mirror" ++ "\n\n" ++ samplePair "gateway" ++ "\n\nLicenses.")).toOption.map List.length == some 2
 
 def observedFor (review : Review) : IO (List Source) := do
-  let endpoint := s!"repos/SafetyMP/{review.repo}/pulls/{review.number}/commits?per_page=100"
-  let commits ← IO.Process.run {cmd := "gh", args := #["api", "--paginate", endpoint, "--jq", ".[].sha"]}
+  let query := "query($repo: String!, $number: Int!, $endCursor: String) {
+    repository(owner: \"SafetyMP\", name: $repo) {
+      pullRequest(number: $number) {
+        commits(first: 100, after: $endCursor) {
+          nodes { commit { oid } }
+          pageInfo { hasNextPage endCursor }
+        }
+      }
+    }
+  }"
+  let commits ← IO.Process.run {cmd := "gh", args := #["api", "graphql", "--paginate",
+    "-f", "query=" ++ query, "-f", "repo=" ++ review.repo, "-F", s!"number={review.number}",
+    "--jq", ".data.repository.pullRequest.commits.nodes[].commit.oid"]}
   return (commits.splitOn "\n").filterMap fun sha =>
     if sha.isEmpty then none else some ⟨review, sha⟩
 
