@@ -1,6 +1,6 @@
 # Find a case by the work you do
 
-Start with a decision you recognize. Each case uses fictional records you can inspect before you act. After you try it, the sponsor question gives you a way to judge whether the proposed change would earn its keep.
+Start with a decision you recognize. Each case uses fictional records you can inspect before you act. To see whether a tool adds anything, try the **comparison** in each case with a method your team already uses. Give both reviewers the same records. Ask each to write down the decision, the record that supports it and who needs to act next. Count unsupported answers and unnecessary holds before comparing time.
 
 **Operations and finance**
 
@@ -35,7 +35,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 [Published demo](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical guide](https://safetymp.github.io/Agentic-Process-Safety/#/overview?age=60&quote=13%3A55&stock=unknown&trial=15) · [Purchase checks and recorded trials](https://github.com/SafetyMP/Agentic-Process-Safety#how-aps-investigates-a-workflow) · [Screenshot — The bearing order from purchase approval to the assembly line](demo-previews/Agentic-Process-Safety.jpg)
 
-**Who would fund it?** The supply-chain lead can compare a rule in the purchasing system with a four-week agent pilot running alongside it. Which catches stale orders, and how much buyer time does each take?
+**Comparison.** The supply-chain lead can use an approved-order list. Keep the quote fixed and try the same request after 59 and 60 seconds. Which method explains why the order stopped and what the buyer needs to renew?
 
 ## Answering a customer about a shipment
 
@@ -45,7 +45,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 [Published demo](https://safetymp.github.io/commerce-reliability-kit/) · [Technical guide](https://safetymp.github.io/commerce-reliability-kit/#technical) · [Order capture and line reconciliation](https://github.com/SafetyMP/commerce-reliability-kit#follow-jos-order-into-the-code) · [Screenshot — How checkout, packing and support see the same order](demo-previews/commerce-reliability-kit.jpg)
 
-**Who would fund it?** The merchant operations lead can compare manual checks with a test of the checkout-to-packing connection. Count calls avoided and promises the packing evidence could actually support.
+**Comparison.** The merchant operations lead can [reverse the two messages for one carton](https://safetymp.github.io/commerce-reliability-kit/#replay). Compare the last message with the packing team’s latest revision. Then tie the revision times. Can Jo still quote an exact count?
 
 ## Handing a safety repair to the next shift
 
@@ -55,7 +55,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 [Published demo](https://safetymp.github.io/Autonomous-EHS-Management/) · [Technical guide](https://safetymp.github.io/Autonomous-EHS-Management/#/technical) · [Shift evidence and review permissions](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/shift-evidence.md) · [Screenshot — A conveyor repair crosses a shift change](demo-previews/Autonomous-EHS-Management.jpg)
 
-**Who would fund it?** The plant manager can compare email, a tracker and a shared action record. Can another shift verify the evidence without sending Maya back to the floor?
+**Comparison.** The plant manager can put the same notes in a shift tracker. Once both crews report on the new condition, introduce an earlier unresolved concern. Which notes need repeating, and who still owes a response? The exercise reviews evidence. A person separately decides whether to close the action.
 
 ## Checking a change to the leave portal
 
@@ -65,7 +65,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 [Published demo](https://safetymp.github.io/HR-ERP/) · [Technical guide](https://safetymp.github.io/HR-ERP/#/technical?panel=request) · [Leave rules and release evidence](https://github.com/SafetyMP/HR-ERP#trace-the-release-evidence) · [Screenshot — The same day off as seen by the employee, manager and HR](demo-previews/HR-ERP.jpg)
 
-**Who would fund it?** The HR technology owner can compare a reviewer checklist, a balance regression test and a broader test pilot. Track missed balance defects alongside review time.
+**Comparison.** The HR systems owner can start with a test that checks only the number of hours. [Compare equal hours across the noon cutoff](https://safetymp.github.io/HR-ERP/#balance-replay) and move the clock forward by one millisecond. What evidence could QA use to catch a future statement, and when would QA need the original query?
 
 ## Timing payments ahead of a funding meeting
 
@@ -75,7 +75,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 [Published demo](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [Technical guide](https://safetymp.github.io/Financial-Digital-Twin-Compliance/workspace/) · [Payment timing and the alert pipeline](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance#follow-northstars-decisions-into-the-code) · [Screenshot — Northstar’s treasury and risk teams prepare for their funding meeting](demo-previews/Financial-Digital-Twin-Compliance.jpg)
 
-**Who would fund it?** The CFO can test whether a shared review file saves time and lets a second reviewer trace the figures to the same source and date.
+**Comparison.** The CFO can start with a versioned spreadsheet. Try two corrections to the same source, then a revised file with an unchanged figure. Can a second reviewer reconstruct the original briefing and say which update, if any, to use?
 
 ## Preparing a client invoice
 
@@ -85,7 +85,7 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 [Standalone demo](https://safetymp.github.io/Professional-Service-Automation/) · [Technical guide](https://safetymp.github.io/Professional-Service-Automation/?treatment=hold#technical/selected) · [Review a register locally](https://github.com/SafetyMP/Professional-Service-Automation/blob/main/docs/exception-queue.md) · [Screenshot — Delivery, finance and client payables prepare for Friday billing](demo-previews/Professional-Service-Automation.jpg)
 
-**Who would fund it?** The finance partner can compare the workbook, a draft register and a parallel billing pilot. Count review time and corrections on the same projects.
+**Comparison.** The finance partner can total the drafts in a workbook. After WD-14, try LS-22. Can the reviewer identify the draft tied to an earlier sign-off even when the total fits, and tell its owner why it needs attention?
 
 The standalone case uses synthetic records and runs in the browser. To exercise a signed-in billing transaction against PostgreSQL, follow the [local setup](https://github.com/SafetyMP/Professional-Service-Automation#quick-start).
 
@@ -97,7 +97,7 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 
 [Published demo](https://safetymp.github.io/Asclepius/) · [Technical guide](https://safetymp.github.io/Asclepius/workspace/) · [Referral matching and record validation](https://github.com/SafetyMP/Asclepius#follow-a-referral-through-the-code) · [Screenshot — Willow sends Maya’s request to Cedar and waits for a specialist’s letter](demo-previews/Asclepius.jpg)
 
-**Who would fund it?** The education lead can compare a mentor walkthrough, a one-page guide and a practice exercise. Can learners explain a new referral a week later, and how much instructor time did it take?
+**Comparison.** The education lead can try a one-page guide alongside [seven new referrals](https://safetymp.github.io/Asclepius/referral-training/). Count wrong filings separately from missed reports. Did each open request reach the right person?
 
 ## Choosing what a study team may receive
 
@@ -107,17 +107,17 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 
 [Published demo](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical guide](https://safetymp.github.io/Healthcare-Data-Exchange/#technical/research/withheld/fields/selected) · [Consent checks and field filtering](https://github.com/SafetyMP/Healthcare-Data-Exchange#trace-the-disclosure-decision-in-code) · [Screenshot — The steward’s desk and the open row on Anna’s study roster](demo-previews/Healthcare-Data-Exchange.jpg)
 
-**Who would fund it?** The exchange operations director can compare manual reviews with a checklist or a rules-assisted pilot. Sample both excess disclosures and authorized requests held up.
+**Comparison.** The exchange operations director can start with a disclosure log. [Follow copies sent before withdrawal](https://safetymp.github.io/Healthcare-Data-Exchange/#recipient-followup). Which recipients acknowledged the notice, which supplied evidence of action and which still need a call?
 
 ## Verifying a withdrawal at the gateway
 
 **healthcare-policy.** Anna has withdrawn permission for research. The steward recorded her choice. The same team may try again, and the privacy officer wants to know what the gateway will do. Its access rule and its copy of Anna’s consent can arrive separately. A premature assurance puts Anna’s privacy at risk. An unnecessary blanket hold delays other work.
 
-**Your decision.** Can you confirm the next matching read will be denied here, or does someone still need to verify it? Inspect the receiving gateway’s record, then try the other shift file.
+**Your decision.** What happened at this gateway between the withdrawal and the handoff? Inspect the responses before telling the privacy officer what you can confirm. A recorded denial only describes that read.
 
 [Published demo](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · [Technical guide](https://safetymp.github.io/Healthcare-Data-Exchange/#operator-guide) · [Policy publication and consent updates](https://github.com/SafetyMP/healthcare-policy#how-the-mirror-fits) · [Screenshot — The access rule and Anna’s withdrawal take separate paths to the gateway](demo-previews/healthcare-policy.jpg)
 
-**Who would fund it?** The exchange operations director can weigh independent rule releases against the cost of maintaining distribution and verifying receipt. The exchange owns the rule and the companion repository mirrors it.
+**Comparison.** The operator can start with a list of denied requests. In [File C](https://safetymp.github.io/Healthcare-Data-Exchange/#operator/c), which response actually answers the question? In [File D](https://safetymp.github.io/Healthcare-Data-Exchange/#operator/d), compare the last response with the whole shift. What would the privacy officer miss by reading only the last row?
 
 ## Coordinating a customer credit across teams
 
@@ -127,7 +127,7 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 
 [Published demo](https://safetymp.github.io/CorpOS/) · [Technical guide](https://safetymp.github.io/CorpOS/#guide) · [Replay a downloaded approval history](https://github.com/SafetyMP/CorpOS/blob/main/docs/guides/approval-replay.md) · [Screenshot — Support, finance and operations each see one part of Ada’s credit](demo-previews/CorpOS.jpg)
 
-**Who would fund it?** The platform engineering lead can compare the ticket queue, a handoff checklist and a shadow pilot. Time how long it takes the next person to find the owner and authority for each action.
+**Comparison.** The platform lead can count votes using today’s staff list. Compare that answer with the owners at the time of each vote. Can a second engineer reproduce the disagreement and tell whether an approved restart ran?
 
 ## Answering a customer about release approval
 
@@ -137,7 +137,7 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 
 [Published demo](https://safetymp.github.io/SOC-2/) · [Technical guide](https://safetymp.github.io/SOC-2/#technical) · [Review a sanitized release packet](https://github.com/SafetyMP/SOC-2/blob/main/docs/release-evidence.md) · [Screenshot — Eastbank considers expanding dispatch software from one depot to three](demo-previews/SOC-2.jpg)
 
-**Who would fund it?** The compliance lead can compare the generated drafts with a structured reply template. Count unsupported claims, missing evidence requests, internal details disclosed and time to a usable answer.
+**Comparison.** The compliance lead can start with a reply template and the earlier release evidence. [Compare two apparently valid packets](https://safetymp.github.io/SOC-2/?release-review=matched&release-deployment=changed&release-compare=prior&release-rebuilt=yes#release). Each build matches its own deployment. Do both packets describe the same file? What should Priya do if she already sent the first answer? Keep internal references out of the customer draft.
 
 ## Investigating a disputed tool decision
 
@@ -147,7 +147,7 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 
 [Published demo](https://safetymp.github.io/FidusGate/#/case) · [Technical guide](https://safetymp.github.io/FidusGate/#/technical?packet=received&fixture=FG-1048&stage=signature) · [Signed decisions and independent file history](https://github.com/SafetyMP/FidusGate#follow-mayas-evidence-through-the-code) · [Screenshot — Maya’s ticket and the customer fix waiting on the investigation](demo-previews/FidusGate.jpg)
 
-**Who would fund it?** The platform security lead can compare a standard log export with a signed-receipt pilot. Count investigation time and the work of managing trusted signing keys.
+**Comparison.** The platform security lead can start with a signed decision log. Add approval for the exact version and inspect the file history. Can Maya identify the editor, or does she still need a record connecting execution to the change?
 
 ## Reviewing a changed release artifact
 
