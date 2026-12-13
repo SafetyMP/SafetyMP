@@ -9,9 +9,9 @@ The field guide pairs each decision with a demo or written exercise, a technical
 | Area | Example decisions |
 | --- | --- |
 | Operations | [Check an order](demo-field-guide.md#buying-parts-for-production) · [Explain a partial shipment](demo-field-guide.md#answering-a-customer-about-a-shipment) · [Hand off a repair](demo-field-guide.md#handing-a-safety-repair-to-the-next-shift) |
-| Finance and people | [Review a leave balance](demo-field-guide.md#checking-a-change-to-the-leave-portal) · [Time payments](demo-field-guide.md#timing-payments-ahead-of-a-funding-meeting) · [Prepare an invoice](demo-field-guide.md#preparing-a-client-invoice) |
+| Finance and people | [Review a leave balance](demo-field-guide.md#checking-a-change-to-the-leave-portal) · [Review a funding alert](demo-field-guide.md#timing-payments-ahead-of-a-funding-meeting) · [Prepare an invoice](demo-field-guide.md#preparing-a-client-invoice) |
 | Healthcare | [Match a referral](demo-field-guide.md#tracking-a-specialists-reply) · [Review a disclosure](demo-field-guide.md#choosing-what-a-study-team-may-receive) · [Check a withdrawal](demo-field-guide.md#verifying-a-withdrawal-at-the-gateway) |
-| Platforms and assurance | [Coordinate a credit](demo-field-guide.md#coordinating-a-customer-credit-across-teams) · [Check release approval](demo-field-guide.md#answering-a-customer-about-release-approval) · [Investigate a tool decision](demo-field-guide.md#investigating-a-disputed-tool-decision) |
+| Platforms and assurance | [Check restart authority](demo-field-guide.md#coordinating-a-customer-credit-across-teams) · [Check release approval](demo-field-guide.md#answering-a-customer-about-release-approval) · [Investigate a tool decision](demo-field-guide.md#investigating-a-disputed-tool-decision) |
 
 The [release artifact exercise](demo-field-guide.md#reviewing-a-changed-release-artifact) comes from the archived Corporate/Site Harness. You can work through it without installing the harness.
 
