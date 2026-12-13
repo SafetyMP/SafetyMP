@@ -8,7 +8,7 @@ I worked in operations and risk management across logistics, manufacturing and l
 
 ## Try a case
 
-The field guide covers 12 interactive cases and 1 archived written case. Each uses fictional records. Pick a role, make a call, then follow the evidence into the code and tests.
+The field guide covers 12 interactive cases and 1 archived written case. Each uses fictional records. Pick a role and make a call. Each interactive case includes a comparison you can try with a familiar tool, from a spreadsheet to a signed decision log.
 
 - **Service desk** · A café needs five lamps tonight. The store says the order shipped. [What can you promise the owner?](https://safetymp.github.io/commerce-reliability-kit/)
 - **Project accounting** · A client reduced its sign-off after two managers drafted invoices. [Which drafts need review?](https://safetymp.github.io/Professional-Service-Automation/)
@@ -30,7 +30,7 @@ Choose a decision to open the exercise or a project name for its setup, tests an
 | [Professional Service Automation](https://github.com/SafetyMP/Professional-Service-Automation) | [Which drafts depend on an earlier client sign-off?](https://safetymp.github.io/Professional-Service-Automation/) |
 | [Asclepius](https://github.com/SafetyMP/Asclepius) | [Which referral does the specialist’s letter answer?](https://safetymp.github.io/Asclepius/) |
 | [Healthcare Data Exchange](https://github.com/SafetyMP/Healthcare-Data-Exchange) | [Which fields can the study coordinator receive?](https://safetymp.github.io/Healthcare-Data-Exchange/) |
-| [healthcare-policy](https://github.com/SafetyMP/healthcare-policy) | [Has the receiving gateway applied a withdrawal?](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) |
+| [healthcare-policy](https://github.com/SafetyMP/healthcare-policy) | [What did the gateway return after withdrawal?](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) |
 | [CorpOS](https://github.com/SafetyMP/CorpOS) | [Do two votes authorize a shared billing restart?](https://safetymp.github.io/CorpOS/#approval) |
 | [SOC-2](https://github.com/SafetyMP/SOC-2) | [Do the approvals cover the deployed file?](https://safetymp.github.io/SOC-2/#release) |
 | [FidusGate](https://github.com/SafetyMP/FidusGate) | [Can a signed denial tell us who changed a file?](https://safetymp.github.io/FidusGate/#/case) |
