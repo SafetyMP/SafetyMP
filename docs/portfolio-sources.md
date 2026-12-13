@@ -4,6 +4,8 @@
 
 The [public inventory](https://github.com/SafetyMP?tab=repositories) still matches the [recorded list](../formal/public-repositories.tsv). It includes the profile, 12 active project repositories and one archive. The [profile](../README.md) now links directly to all 13 projects. The [documentation guide](README.md) separates the published cases from earlier review builds and the [walkthrough review](reviews/audience-audit.md).
 
+Eleven public sites host twelve interactive cases. Healthcare Data Exchange hosts the gateway operator exercise for healthcare-policy. The field guide starts with the current decision in each demo and links to earlier exercises separately. The archived site release example can be reviewed in the guide without running the harness. The linked screenshots illustrate the setting and can differ from the latest controls.
+
 The published demo entry points responded to HTTP requests during this review. The historical walkthroughs and project-specific checks retain their original scope and dates.
 
 ## November 23, 2026
