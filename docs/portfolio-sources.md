@@ -1,5 +1,11 @@
 # Portfolio source notes
 
+## December 13, 2026
+
+The [public inventory](https://github.com/SafetyMP?tab=repositories) still matches the [recorded list](../formal/public-repositories.tsv). It includes the profile, 12 active project repositories and one archive. The [profile](../README.md) now links directly to all 13 projects. The [documentation guide](README.md) separates the published cases from earlier review builds and the [walkthrough review](reviews/audience-audit.md).
+
+The published demo entry points responded to HTTP requests during this review. The historical walkthroughs and project-specific checks retain their original scope and dates.
+
 ## November 23, 2026
 
 The [field guide](demo-field-guide.md) covers twelve interactive cases and one archived written exercise. Ten GitHub Pages sites serve eleven cases. Healthcare Data Exchange hosts both the data steward’s disclosure desk and the healthcare-policy operator’s withdrawal case. Each has a separate entry point and technical guide. PSA’s standalone billing case runs in the browser. Running a signed-in transaction requires the local application and database. [Public repository inventory](https://github.com/SafetyMP?tab=repositories)
