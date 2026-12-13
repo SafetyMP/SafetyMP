@@ -16,6 +16,18 @@ The field guide covers 12 interactive cases and 1 archived written case. Each us
 
 [Browse all cases](docs/demo-field-guide.md) · [Documentation and review notes](docs/README.md)
 
+## Already have a test in mind?
+
+Start with the fictional examples below. The linked instructions show what you can run locally and which inputs the checker accepts.
+
+| Your question | Try a disagreement | Reproduce it locally |
+| --- | --- | --- |
+| Did a rule change move a purchasing error to a different order? | [Compare two runs](https://safetymp.github.io/Agentic-Process-Safety/#/study?section=case-runs) | [Results on the same 11 orders](https://github.com/SafetyMP/Agentic-Process-Safety/blob/main/docs/DISPATCH_BOUNDARY_EVALUATION.md#compare-two-runs) |
+| Would a ticket let a restart run after a stop? | [Compare approval rules](https://safetymp.github.io/CorpOS/#approval-check) | [CSV of outcomes on 288 simulated histories](https://github.com/SafetyMP/CorpOS/blob/main/docs/guides/approval-replay.md#compare-another-rule) |
+| Has a credit actually reduced the excess on an invoice? | [Open the correction file](https://safetymp.github.io/Professional-Service-Automation/?order=RD-07) | [Read-only billing register](https://github.com/SafetyMP/Professional-Service-Automation/blob/main/docs/exception-queue.md#run-locally) |
+| Did two training groups make different mistakes despite equal scores? | [Compare referral practice](https://safetymp.github.io/Asclepius/referral-training/compare/) | [Responses to the fictional packets](https://github.com/SafetyMP/Asclepius/blob/main/docs/REFERRAL_TRANSFER.md#run-a-local-comparison) |
+| Has anything arrived since the last shift review? | [Refresh the shift file](https://safetymp.github.io/Autonomous-EHS-Management/#/case?section=refresh) | [Signed-in verification forms](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/shift-evidence.md#check-again-while-drafting-verification-notes) |
+
 ## Project directory
 
 Choose a decision to open the exercise or a project name for its setup, tests and limitations. Connected applications and reference services have separate setup requirements.
