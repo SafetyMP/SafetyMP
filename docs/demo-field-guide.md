@@ -37,6 +37,8 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 **Comparison.** The supply-chain lead can use an approved-order list. Keep the quote fixed and try the same request after 59 and 60 seconds. Which method explains why the order stopped and what the buyer needs to renew?
 
+**Try a second decision.** Two versions of a purchasing rule each release one order incorrectly. [Compare the eleven orders](https://safetymp.github.io/Agentic-Process-Safety/#/study?section=case-runs) and find which failure moved. Omit a result and check whether the comparison still covers every order. [Replay both runs locally](https://github.com/SafetyMP/Agentic-Process-Safety/blob/main/docs/DISPATCH_BOUNDARY_EVALUATION.md#compare-two-runs).
+
 ## Answering a customer about a shipment
 
 **Commerce Reliability Kit.** Mina needs five lamps for her café’s opening night. North Quay sent one shipping notice. Jo at the service desk can see the order, but the packing crew recorded what went into the carton. Calling the bench takes a packer away from the next order.
@@ -56,6 +58,8 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 [Published demo](https://safetymp.github.io/Autonomous-EHS-Management/) · [Technical guide](https://safetymp.github.io/Autonomous-EHS-Management/#/technical) · [Shift evidence and review permissions](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/shift-evidence.md) · [Screenshot — A conveyor repair crosses a shift change](demo-previews/Autonomous-EHS-Management.jpg)
 
 **Comparison.** The plant manager can put the same notes in a shift tracker. Once both crews report on the new condition, introduce an earlier unresolved concern. Which notes need repeating, and who still owes a response? The exercise reviews evidence. A person separately decides whether to close the action.
+
+**Try a second decision.** Alex opens the verification form. A concern arrives while Alex drafts the note. [Check for changes](https://safetymp.github.io/Autonomous-EHS-Management/#/case?section=refresh), then try a failed refresh. What evidence is still current? The [signed-in forms](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/shift-evidence.md#check-again-while-drafting-verification-notes) show a snapshot. Later records can still arrive before the person submits the decision.
 
 ## Checking a change to the leave portal
 
@@ -87,6 +91,8 @@ A **Published demo** opens the project’s hosted case. PSA offers a **Standalon
 
 **Comparison.** The finance partner can total the drafts in a workbook. After WD-14, try LS-22. Can the reviewer identify the draft tied to an earlier sign-off even when the total fits, and tell its owner why it needs attention?
 
+**Try a second decision.** [Open RD-07](https://safetymp.github.io/Professional-Service-Automation/?order=RD-07). The client accepted $14,400 after Finance had invoiced $16,000. Compare a pending $1,600 credit with a posted $600 credit. How much excess remains in each case? [Check the exported register locally](https://github.com/SafetyMP/Professional-Service-Automation/blob/main/docs/exception-queue.md#run-locally). The exercise never posts a credit.
+
 The standalone case uses synthetic records and runs in the browser. To exercise a signed-in billing transaction against PostgreSQL, follow the [local setup](https://github.com/SafetyMP/Professional-Service-Automation#quick-start).
 
 ## Tracking a specialist’s reply
@@ -98,6 +104,8 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 [Published demo](https://safetymp.github.io/Asclepius/) · [Technical guide](https://safetymp.github.io/Asclepius/workspace/) · [Referral matching and record validation](https://github.com/SafetyMP/Asclepius#follow-a-referral-through-the-code) · [Screenshot — Willow sends Maya’s request to Cedar and waits for a specialist’s letter](demo-previews/Asclepius.jpg)
 
 **Comparison.** The education lead can try a one-page guide alongside [seven new referrals](https://safetymp.github.io/Asclepius/referral-training/). Count wrong filings separately from missed reports. Did each open request reach the right person?
+
+**Try a second decision.** [Compare two fictional groups](https://safetymp.github.io/Asclepius/referral-training/compare/) with equal scores. One files unsupported receipts. The other misses reports. Which coaching exercise would you choose? Try **Missing reports** and check what the groups still have in common. [Rescore the synthetic exercises locally](https://github.com/SafetyMP/Asclepius/blob/main/docs/REFERRAL_TRANSFER.md#run-a-local-comparison).
 
 ## Choosing what a study team may receive
 
@@ -128,6 +136,8 @@ The standalone case uses synthetic records and runs in the browser. To exercise 
 [Published demo](https://safetymp.github.io/CorpOS/) · [Technical guide](https://safetymp.github.io/CorpOS/#guide) · [Replay a downloaded approval history](https://github.com/SafetyMP/CorpOS/blob/main/docs/guides/approval-replay.md) · [Screenshot — Support, finance and operations each see one part of Ada’s credit](demo-previews/CorpOS.jpg)
 
 **Comparison.** The platform lead can count votes using today’s staff list. Compare that answer with the owners at the time of each vote. Can a second engineer reproduce the disagreement and tell whether an approved restart ran?
+
+**Try a second decision.** [Compare 288 histories](https://safetymp.github.io/CorpOS/#approval-check). Choose **Ignore stop**, then **Partial run**. Which cases show an execution error, and which lack an observation? [Check another rule locally](https://github.com/SafetyMP/CorpOS/blob/main/docs/guides/approval-replay.md#compare-another-rule). Keep the input CSV alongside the reference replay to preserve what the other rule did.
 
 ## Answering a customer about release approval
 
