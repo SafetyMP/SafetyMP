@@ -6,17 +6,39 @@
 
 I worked in operations and risk management across logistics, manufacturing and life sciences. Now I’m pursuing my MBA at Washington University’s Olin Business School (Class of 2027). I build open-source software to explore how teams make decisions when the records they rely on change.
 
-## Try a case
+## Which decision is yours?
 
-The field guide covers 12 interactive cases and 1 archived written case. Each uses fictional records. Pick a role and make a call. Each interactive case includes a comparison you can try with a familiar tool, from a spreadsheet to a signed decision log.
+The field guide covers 12 interactive cases and 1 archived written case. Each uses fictional records. Start with a question to make the decision yourself. The second link opens a follow-up exercise.
 
-- **Service desk** · A café needs five lamps tonight. The store says the order shipped. [What can you promise the owner?](https://safetymp.github.io/commerce-reliability-kit/)
-- **Project accounting** · A client reduced its sign-off after two managers drafted invoices. [Which drafts need review?](https://safetymp.github.io/Professional-Service-Automation/)
-- **Release engineering** · A customer is deciding whether to expand a rollout. [Can you confirm the file they received was reviewed?](https://safetymp.github.io/SOC-2/#release)
+**Operations**
 
-[Browse all cases](docs/demo-field-guide.md) · [Documentation and review notes](docs/README.md)
+- **Buyer** · [Can I send the order?](https://safetymp.github.io/Agentic-Process-Safety/#/study) → [See what changed between approval and dispatch](https://safetymp.github.io/Agentic-Process-Safety/#/study?section=case-timing)
+- **Service desk lead** · [Can I promise all five lamps?](https://safetymp.github.io/commerce-reliability-kit/) → [Replay the carton correction with an integration engineer](https://safetymp.github.io/commerce-reliability-kit/#replay)
+- **Shift supervisor** · [Do the notes cover a loaded conveyor?](https://safetymp.github.io/Autonomous-EHS-Management/) → [Check what arrived during verification](https://safetymp.github.io/Autonomous-EHS-Management/#/case?section=refresh)
 
-## Already have a test in mind?
+**Finance and people**
+
+- **Project accountant** · [Can both drafts go out?](https://safetymp.github.io/Professional-Service-Automation/) → [Reconcile a credit on an issued invoice](https://safetymp.github.io/Professional-Service-Automation/?order=RD-07)
+- **Risk reviewer** · [What did the funding meeting know?](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) → [Brief the next reviewer on a revised schedule](https://safetymp.github.io/Financial-Digital-Twin-Compliance/#correction-brief)
+- **HR reviewer** · [Can Alex rely on the balance?](https://safetymp.github.io/HR-ERP/) → [Choose checks for the files that changed](https://safetymp.github.io/HR-ERP/#change-review)
+
+**Healthcare**
+
+- **Referral coordinator** · [Which request does the letter answer?](https://safetymp.github.io/Asclepius/) → [Choose a coaching exercise for two groups](https://safetymp.github.io/Asclepius/referral-training/compare/)
+- **Data steward** · [Which fields does the study need?](https://safetymp.github.io/Healthcare-Data-Exchange/) → [See what the gateway recorded after withdrawal](https://safetymp.github.io/Healthcare-Data-Exchange/#operator)
+- **Privacy officer** · [What did the gateway return?](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) → [Brief the incoming shift about earlier copies](https://safetymp.github.io/Healthcare-Data-Exchange/#shift-handoff)
+
+**Platforms and assurance**
+
+- **Platform lead** · [Do two votes authorize a restart?](https://safetymp.github.io/CorpOS/#approval) → [Show another engineer where two rules disagree](https://safetymp.github.io/CorpOS/#approval-check)
+- **Compliance lead** · [Which version reached Eastbank?](https://safetymp.github.io/SOC-2/#release) → [Check what repository settings can establish](https://safetymp.github.io/SOC-2/#settings)
+- **Release lead** · [Can Maya ship the scheduling fix?](https://safetymp.github.io/FidusGate/#/case) → [Request the missing records from engineering](https://safetymp.github.io/FidusGate/#/release-review?view=engineering)
+
+[Case guide and teaching prompts](docs/demo-field-guide.md) · [Documentation and review notes](docs/README.md)
+
+<details>
+<summary>For engineers and educators · Run five comparisons locally</summary>
+
 
 Start with the fictional examples below. The linked instructions show what you can run locally and which inputs the checker accepts.
 
@@ -28,7 +50,12 @@ Start with the fictional examples below. The linked instructions show what you c
 | Did two training groups make different mistakes despite equal scores? | [Compare referral practice](https://safetymp.github.io/Asclepius/referral-training/compare/) | [Responses to the fictional packets](https://github.com/SafetyMP/Asclepius/blob/main/docs/REFERRAL_TRANSFER.md#run-a-local-comparison) |
 | Has anything arrived since the last shift review? | [Refresh the shift file](https://safetymp.github.io/Autonomous-EHS-Management/#/case?section=refresh) | [Signed-in verification forms](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/shift-evidence.md#check-again-while-drafting-verification-notes) |
 
+</details>
+
 ## Project directory
+
+<details>
+<summary>Browse the 12 active projects and the archived exercise</summary>
 
 Choose a decision to open the exercise or a project name for its setup, tests and limitations. Connected applications and reference services have separate setup requirements.
 
@@ -47,6 +74,8 @@ Choose a decision to open the exercise or a project name for its setup, tests an
 | [SOC-2](https://github.com/SafetyMP/SOC-2) | [Do the approvals cover the deployed file?](https://safetymp.github.io/SOC-2/#release) |
 | [FidusGate](https://github.com/SafetyMP/FidusGate) | [Can a signed denial tell us who changed a file?](https://safetymp.github.io/FidusGate/#/case) |
 | [Corporate/Site Harness](https://github.com/SafetyMP/corporate-site-harness) **(archived)** | [Can the team reuse a check after a file changes?](docs/demo-field-guide.md#reviewing-a-changed-release-artifact) |
+
+</details>
 
 ## Evidence and contributions
 
