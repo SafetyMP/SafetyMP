@@ -76,7 +76,7 @@ end PreviewSources
 
 open PreviewSources in
 def main : IO Unit := do
-  let root : System.FilePath := "docs/review-builds"
+  let root : System.FilePath := "docs/archive/builds"
   let mut reported : List Source := []
   let mut count := 0
   for entry in ← root.readDir do

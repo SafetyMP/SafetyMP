@@ -53,10 +53,21 @@ def checkCase (inventory : List Entry) (caseText : String) : IO String := do
     let [guide] := guides | throw (IO.userError (title ++ " must have one technical guide"))
     require (demo.startsWith host && guide.startsWith host && demo != guide)
       (title ++ " needs distinct case and technical links at " ++ host)
+    require (labeledTargets caseText "Latest release" == ["https://github.com/SafetyMP/" ++ repo ++ "/releases/latest"])
+      (title ++ " needs the owning project’s release page")
     let preview := "demo-previews/" ++ repo ++ ".jpg"
     require ((targets caseText).contains preview && (← System.FilePath.pathExists ("docs" / (preview : System.FilePath))))
       (title ++ " needs a checked-in preview at " ++ preview)
   return repo
+
+/-- Every business case is reached exactly once from the public profile.
+    Two exercises can share the same host but must have distinct links. -/
+def exactRoutes (listed expected : List String) : Bool :=
+  decide expected.Nodup && covers listed expected
+
+#guard exactRoutes ["a#operator", "a"] ["a", "a#operator"]
+#guard !exactRoutes ["a", "a"] ["a", "a#operator"]
+#guard !exactRoutes ["a", "a"] ["a", "a"]
 
 end Portfolio
 
@@ -80,5 +91,9 @@ def main (args : List String) : IO Unit := do
   let archived := (inventory.filter fun e => e.repo != "SafetyMP" && e.archived).length
   let archivedNoun := if archived == 1 then "case" else "cases"
   let claim := s!"The field guide covers {cases.length - archived} interactive cases and {archived} archived written {archivedNoun}."
-  require ((← IO.FS.readFile "README.md").contains claim) ("Update the profile coverage sentence: " ++ claim)
+  let profile ← IO.FS.readFile "README.md"
+  let published := labeledTargets guide "Published demo" ++ labeledTargets guide "Standalone demo"
+  let linked := (targets profile).filter (·.startsWith "https://safetymp.github.io/")
+  require (exactRoutes linked published) "Each distinct demo must appear exactly once on the profile"
+  require (profile.contains claim) ("Update the profile coverage sentence: " ++ claim)
   IO.println claim
