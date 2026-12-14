@@ -8,6 +8,12 @@ Send profile and directory changes here. For product features, documentation or 
 
 Follow the [Code of Conduct](CODE_OF_CONDUCT.md) and use [private reporting](SECURITY.md) for vulnerabilities.
 
+## Reviewing changes to a story
+
+Keep the author’s introduction and approach separate from the example used to illustrate them. When editing a case, compare it with the earlier revision that best explains the decision. Identify what the new version could lose. Try the same example in both versions, including a case where the old approach works well. Follow the choice into the consequence for the next person. Check older bookmarks and the way back on a phone and a desktop.
+
+Cite a project revision for a design change and identify any proposed business benefit as a hypothesis. A faster task can still leave more work for the next shift. Explain what would persuade the sponsor to keep the existing process.
+
 ## Keep the portfolio current
 
 - Check the public default branch, relevant implementation guides, and repository archive status before changing a description. Local work and open proposals are not automatically published capability.

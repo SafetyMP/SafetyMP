@@ -1,6 +1,6 @@
 # Choosing a project
 
-[Find a decision by role](../README.md) or [open the case guide](demo-field-guide.md) for a comparison to try, a measure for a pilot and the project's technical walkthrough. Each exercise uses fictional records. In the case guide, select a project name for setup or **Latest release** for the version and change notes.
+[Read the business stories](lessons/README.md) to see what each team tried, what changed and how to test the idea. [Find a decision by role](../README.md) or [open the case guide](demo-field-guide.md) for a comparison to try, a measure for a pilot and the project's technical walkthrough. Each exercise uses fictional records. In the case guide, select a project name for setup or **Latest release** for the version and change notes.
 
 ## Evaluating a pilot
 

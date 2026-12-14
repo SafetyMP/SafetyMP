@@ -36,6 +36,16 @@ def sourceRepo (url : String) : Option String := do
 def labeledTargets (caseText label : String) : List String :=
   ((caseText.splitOn ("[" ++ label ++ "](")).drop 1).map fun s => (s.splitOn ")").head!
 
+/-- An implementation link must open the owning project's written guide.
+    Earlier simulator entry points used to restart a different case. -/
+def writtenGuide (repo url : String) : Bool :=
+  url.startsWith ("https://github.com/SafetyMP/" ++ repo ++ "/blob/main/") &&
+  url.endsWith ".md" && !url.contains ".." && !url.contains "?" && !url.contains "#"
+
+#guard writtenGuide "A" "https://github.com/SafetyMP/A/blob/main/docs/README.md"
+#guard !writtenGuide "A" "https://safetymp.github.io/A/?order=RD-07"
+#guard !writtenGuide "A" "https://github.com/SafetyMP/B/blob/main/docs/README.md"
+
 def checkCase (inventory : List Entry) (caseText : String) : IO String := do
   let title := (caseText.splitOn "\n").head!
   let [repo] := ((targets caseText).filterMap sourceRepo).eraseDups
@@ -51,13 +61,24 @@ def checkCase (inventory : List Entry) (caseText : String) : IO String := do
     let host := "https://safetymp.github.io/" ++ (if repo == "healthcare-policy" then "Healthcare-Data-Exchange" else repo) ++ "/"
     let [demo] := demos | throw (IO.userError (title ++ " must have one demo"))
     let [guide] := guides | throw (IO.userError (title ++ " must have one technical guide"))
-    require (demo.startsWith host && guide.startsWith host && demo != guide)
-      (title ++ " needs distinct case and technical links at " ++ host)
+    require (demo.startsWith host && writtenGuide repo guide)
+      (title ++ " needs a case at " ++ host ++ " and an implementation guide in " ++ repo)
     require (labeledTargets caseText "Latest release" == ["https://github.com/SafetyMP/" ++ repo ++ "/releases/latest"])
       (title ++ " needs the owning project’s release page")
     let preview := "demo-previews/" ++ repo ++ ".jpg"
     require ((targets caseText).contains preview && (← System.FilePath.pathExists ("docs" / (preview : System.FilePath))))
       (title ++ " needs a checked-in preview at " ++ preview)
+  let [story] := (targets caseText).filter (·.startsWith "lessons/")
+    | throw (IO.userError (title ++ " needs one business story"))
+  require (story.endsWith ".md" && !story.contains "..") ("Invalid story path " ++ story)
+  let body ← IO.FS.readFile ("docs" / (story : System.FilePath))
+  let expectedLink := if entry.archived then "../demo-field-guide.md#reviewing-a-changed-release-artifact"
+    else demos.head!
+  require ((targets body).filter (fun u => u.startsWith "https://safetymp.github.io/" ||
+      u.startsWith "../demo-field-guide.md#") == [expectedLink])
+    (title ++ " must open its own case from the story")
+  require ((targets body).any (·.startsWith ("https://github.com/SafetyMP/" ++ repo ++ "/commit/")))
+    (title ++ " needs a primary source from its project history")
   return repo
 
 /-- Every business case is reached exactly once from the public profile.
@@ -68,6 +89,18 @@ def exactRoutes (listed expected : List String) : Bool :=
 #guard exactRoutes ["a#operator", "a"] ["a", "a#operator"]
 #guard !exactRoutes ["a", "a"] ["a", "a#operator"]
 #guard !exactRoutes ["a", "a"] ["a", "a"]
+
+/-- Keep the author's positioning and method ahead of the demo directory. -/
+def hasPositioning (s : String) : Bool :=
+  let opening := (s.splitOn "\n## ").head!
+  let beforeCases := (s.splitOn "\n## Explore the portfolio").head!
+  opening.contains "**Business Transformation · AI Strategy · Operational Performance**" &&
+    opening.contains "I build in public to explore how technology can improve the way organizations work." &&
+    beforeCases.contains "## How I approach the work" &&
+    ["Question the process", "Connect business and technology", "Evaluate the evidence",
+     "Make improvement sustainable"].all (fun phrase => beforeCases.contains ("**" ++ phrase))
+
+#guard !hasPositioning "# SafetyMP\n\n## Explore the portfolio"
 
 end Portfolio
 
@@ -83,6 +116,12 @@ def main (args : List String) : IO Unit := do
   require (names.contains "SafetyMP" && names.Nodup) "Inventory needs the profile and unique repository names"
   let guide ← IO.FS.readFile "docs/demo-field-guide.md"
   let cases ← ((guide.splitOn "\n## ").drop 1).mapM (checkCase inventory)
+  let stories := (targets guide).filter (fun u => u.startsWith "lessons/" && u != "lessons/README.md")
+  let index ← IO.FS.readFile "docs/lessons/README.md"
+  let entries := String.intercalate "\n" ((index.splitOn "\n").filter (·.startsWith "- ["))
+  let chapters := ((targets entries).filter (fun u => u.endsWith ".md" && !u.contains "/")).map ("lessons/" ++ ·)
+  require (exactRoutes chapters stories && stories.length == cases.length)
+    "Each case needs a distinct story with one entry in the story index"
   let expected := names.filter (· != "SafetyMP")
   let missing := expected.filter (!cases.contains ·)
   let repeated := cases.filter fun r => cases.count r > 1
@@ -92,6 +131,8 @@ def main (args : List String) : IO Unit := do
   let archivedNoun := if archived == 1 then "case" else "cases"
   let claim := s!"The field guide covers {cases.length - archived} interactive cases and {archived} archived written {archivedNoun}."
   let profile ← IO.FS.readFile "README.md"
+  require (hasPositioning profile)
+    "Check the profile opening and approach against the author's positioning before changing the case list"
   let published := labeledTargets guide "Published demo" ++ labeledTargets guide "Standalone demo"
   let linked := (targets profile).filter (·.startsWith "https://safetymp.github.io/")
   require (exactRoutes linked published) "Each distinct demo must appear exactly once on the profile"

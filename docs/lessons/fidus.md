@@ -1,0 +1,19 @@
+# Two crews, one job and a disputed release
+
+FidusGate · Fictional case · [Try the decision](https://safetymp.github.io/FidusGate/#/case) · [All stories](README.md)
+
+Two crews are heading to the same customer. A dispatcher catches the booking error by phone. Tonight’s software update could prevent a repeat, but it also changes the permissions of the AI assistant that helps write software. A teammate says the assistant had permission to change those rules. The signed record says the request was denied.
+
+Maya owns the release. Waiting keeps dispatchers calling crews through another shift. Shipping could put a disputed change into service. Then a second reviewer approves the latest version. Has that settled the matter? What if an independent record shows the denied request actually ran?
+
+## The evidence that changed the product
+
+The [original VeritasAudit design](https://github.com/SafetyMP/FidusGate/commit/f3d480c8ca2a3e8cc33c72aa4788be06369b14c7) proposed broad control over AI-assisted development. [September’s narrower proposition](https://github.com/SafetyMP/FidusGate/commit/26860fdfff40c3dc9be05fedf528f4151ffb49d1) centered on signed decisions but treated a missing receipt as evidence that nothing happened. [October’s correction](https://github.com/SafetyMP/FidusGate/commit/a7a63eb361f680af3557cb9a836d08d31575280f) acknowledged that the gateway sees only calls sent through it. December [preserved the original decision separately from later policy checks](https://github.com/SafetyMP/FidusGate/commit/55f95ff3859b28d878d278a612e5fc7bc22c2f79). A credible record can answer one question and leave another open.
+
+A business should be able to challenge an automated action and reconstruct who had authority at the time. A signature gives the investigator a starting point. The operating value comes from assigning each unresolved question to someone who can answer it.
+
+[GitHub can dismiss approvals after a change](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches). [Open Policy Agent logs policy queries](https://www.openpolicyagent.org/docs/management-decision-logs). The release lead needs to connect those records with independent observations. Maya checks that the reviewer approved this exact version. Engineering matches the request to the execution record. Platform security investigates [a denial paired with observed execution](https://github.com/SafetyMP/FidusGate/commit/a46ba73f84006c7a6e9f661e82a77a3be4b8b16c). Establishing who edited the file requires a separate link. Dispatch keeps checking for duplicate bookings until a fix is in use.
+
+## A decision for the sponsor
+
+Give reviewers the same fictional disputes with and without the structured handoff. Count unsupported accusations, missed contradictions and time to assign the right owner. Drop the pilot if reviewers get faster by overlooking contradictions. This exercise provides no measured labor savings, proof of authorship or permission to ship.

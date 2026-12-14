@@ -1,0 +1,62 @@
+# What changes when the work gets faster?
+
+Suppose a plant cuts the time it takes to write a corrective action report from an hour to a minute. The maintenance team has finished the repair. The next shift still has to observe the line under load. If the faster report lets the supervisor get that observation before the crew leaves, the plant has gained something. If it lets the supervisor close the case before anyone asks, the same time saving has made the decision worse.
+
+That hypothetical is one way to read the history of SafetyMP. The [September profile](https://github.com/SafetyMP/SafetyMP/commit/7bcb4fe32ebb0a6daee8807971e39517e0053260) started in environmental health and safety. A person owns the follow-up. A reviewer checks what happened. The question was whether that approach would travel to other departments as software took on more work. An [early qualification](https://github.com/SafetyMP/SafetyMP/commit/a7212682d610e0a1bf065b4e86003332c8dcd15a) matters today. Showing that individual checks work leaves open how they perform together in a real organization.
+
+In October the [profile asked](https://github.com/SafetyMP/SafetyMP/commit/fe4e3181cb63c9a19556b04fdbd6699daeacf5fa) a broader question.
+
+> How do organizations turn new technology into operating capability without losing control of execution?
+
+The [November discussion of AI risk](https://github.com/SafetyMP/SafetyMP/commit/3727fc37d094ba6f1aefc1a239e63c442a4cec8e) gave the second half of that question equal weight. Escalating everything protects a purchasing department from placing an order on the wrong terms. It can also leave a production line waiting for parts. The [business transformation perspective](https://github.com/SafetyMP/SafetyMP/commit/27ac23287e53d336322435da697985310b961e27) takes the next step. Before buying a faster way to complete a task, ask why the organization does it that way.
+
+## Who gets the time back?
+
+Consider a purchasing department that frees up an hour. The buyer can review the handful of orders whose terms have changed while ordinary orders go through. In a clinic, the same question leads somewhere else. A coordinator can find out why a specialist’s report is missing while leaving completed requests alone. In each case the sponsor has to decide where the time will go, who can act and what result would justify the investment.
+
+Research on [technology and productivity](https://www.nber.org/system/files/working_papers/w25148/w25148.pdf) describes how changes in processes and skills contribute to the value of a new technology. The [NIST AI playbook](https://airc.nist.gov/airmf-resources/playbook/govern/) asks organizations to distinguish what people and AI systems are responsible for. Both help frame a pilot. Neither establishes a return for these projects.
+
+## What would change the recommendation?
+
+In the [billing case](psa.md), blocking both invoices prevents an overcharge. It also leaves $3,000 of potential billing on the table. The question for Finance is whether the two project leads can agree on which work the client accepted before the billing deadline.
+
+In the [referral exercise](asclepius.md), two groups can each get 12 out of 14 decisions right. One group stops follow-up too soon. The other chases reports already on file. An average score would send both groups to the same training. Their mistakes call for different coaching.
+
+The same principle applies to software upgrades. Keep a case the current process gets right. Give the replacement that case alongside the one it was meant to fix. If the error simply moves to another customer, the pilot has exposed a tradeoff the sponsor needs to see.
+
+## A decision for the leadership team
+
+Choose one promise that customers or employees depend on. Give two teams the same unfamiliar cases. Let one use current practice and the other try a redesigned process. Switch methods for a second set. Have an independent reviewer check which promises held, which valid requests waited and who did the extra work. Include training, support and exception handling in the cost.
+
+A pilot earns a wider trial when the people receiving the work can depend on it and the organization can afford to keep it that way. If the gains disappear once the next shift’s time is counted, change the process again.
+
+## Explore the cases
+
+These are interpretations of project history. The linked revisions document design choices. The scenarios are fictional, and the tests proposed below have no implied customer results.
+
+### Where can a team stop repeating work?
+
+- [The repair is finished. What should the next shift check?](ehs.md) · Autonomous EHS
+- [Three messages and one call the next shift can skip](asclepius.md) · Asclepius
+- [The price of an early promise](commerce.md) · Commerce Reliability Kit
+
+### How much authority should move with a job?
+
+- [The second between permission and purchase](aps.md) · Agentic Process Safety
+- [The $49 decision that could interrupt every payment](corp.md) · CorpOS
+- [Two crews, one job and a disputed release](fidus.md) · FidusGate
+- [Which package should reach the approver?](archive.md) · Corporate/Site Harness, archived
+
+### What can people count on today?
+
+- [Before Alex books the flight](hr.md) · HR ERP
+- [Two project leads, one client promise](psa.md) · Professional Service Automation
+- [What the CFO knew at 10:00](finance.md) · Financial Digital Twin
+
+### What does the other party actually receive?
+
+- [Would two more identifiers help anyone finish the work?](exchange.md) · Healthcare Data Exchange
+- [Eight minutes after withdrawal](policy.md) · healthcare-policy
+- [What happens to yesterday’s assurance?](soc.md) · SOC-2
+
+[Business case guide](../demo-field-guide.md) · [Portfolio](../../README.md)

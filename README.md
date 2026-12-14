@@ -1,30 +1,56 @@
-# Sage Hart · SafetyMP
+# Sage Hart | SafetyMP
 
-I build software for teams that have to act while their records are changing. My background spans logistics, manufacturing and life sciences. I’m pursuing an MBA at Washington University’s Olin Business School, Class of 2027.
+**Business Transformation · AI Strategy · Operational Performance**
 
-## Try a decision your team owns
+I build in public to explore how technology can improve the way organizations work.
 
-A customer needs five lamps for tonight’s opening. Your packing records account for only three. Can the team catch the wrong shipping notice without delaying every other customer?
+My background in operations and risk management across logistics, manufacturing, and life sciences taught me that better outcomes often start by questioning familiar processes. I'm now pursuing my MBA at Washington University's Olin Business School (Class of 2027) and working on AI-enabled business transformation.
 
-Pick a role and try a decision. Each case uses fictional records so you can compare what happens when you choose differently.
+What interests me about AI is not simply automating existing work, but reconsidering why we do it that way in the first place. This portfolio explores those questions through open-source prototypes, experiments, and practical business scenarios.
 
-| Team | Try the demo | What to compare |
-| --- | --- | --- |
-| Customer operations | [Decide which shipment notices to send](https://safetymp.github.io/commerce-reliability-kit/) | False promises and avoidable delays |
-| Procurement | [Choose when to recheck a supplier’s price](https://safetymp.github.io/Agentic-Process-Safety/#/study) | Orders sent on changed terms and valid orders delayed |
-| Client services | [Split a limited billing allowance](https://safetymp.github.io/Professional-Service-Automation/) | Billable work kept moving and disputed charges held |
-| Treasury | [Challenge a funding update](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) | Exposure that a replacement file can hide |
-| People operations | [Test a ten-day leave plan](https://safetymp.github.io/HR-ERP/) | Hours left or missing on the day of booking |
-| Site operations | [Assign the next shift’s follow-up](https://safetymp.github.io/Autonomous-EHS-Management/) | Missed checks and duplicate requests |
-| Clinic administration | [Coach a referral coordinator](https://safetymp.github.io/Asclepius/) | Chasing completed work or losing an open request |
-| Data stewardship | [Screen three requests for records](https://safetymp.github.io/Healthcare-Data-Exchange/) | Useful data shared and unnecessary fields withheld |
-| Privacy operations | [Check whether a withdrawal took effect](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) | Gaps between a policy release and the system response |
-| Operations leadership | [Choose a restart rule after a team change](https://safetymp.github.io/CorpOS/) | Incorrect approvals and avoidable downtime |
-| Customer assurance | [Decide whether to stand by a customer reply](https://safetymp.github.io/SOC-2/) | Assurances that need correcting after a release changes |
-| Service delivery | [Decide whether to use a scheduling fix](https://safetymp.github.io/FidusGate/#/case) | Time spent checking crews and the risk of an unreviewed update |
+## What changes when a company delegates work to AI?
 
-[Case guide with source code and pilot measures](docs/demo-field-guide.md) · [How to evaluate a pilot](docs/README.md)
+A maintenance team finishes a repair. The next shift still needs to find out whether the repair worked. Suppose an AI assistant can summarize the work order in seconds. Who will ask the operator what happened under load? Who can decide that the problem is resolved?
 
-The field guide covers 12 interactive cases and 1 archived written case. For release teams, the [Corporate/Site Harness exercise](docs/demo-field-guide.md#reviewing-a-changed-release-artifact) asks when a file change invalidates an approval.
+That difference between finishing a task and achieving an outcome runs through these projects. In purchasing, it shows up in the seconds between approval and a supplier commitment. In a clinic, it can mean a scheduled visit disappears from the follow-up list before the report arrives.
 
-[LinkedIn](https://www.linkedin.com/in/sage-hart-csp) · [Hugging Face](https://huggingface.co/SafetyMP) · [Contribute](.github/CONTRIBUTING.md) · [Security](.github/SECURITY.md) · [License](LICENSE)
+[Read the story behind the projects](docs/lessons/README.md)
+
+[Take over the next shift](https://safetymp.github.io/Autonomous-EHS-Management/) · [Decide what an AI buyer can commit to](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Find the missing referral report](https://safetymp.github.io/Asclepius/)
+
+## How I approach the work
+
+- **Question the process:** identify the outcome the organization needs and challenge assumptions about how the work must be done.
+- **Connect business and technology:** translate operational problems into testable workflows, prototypes, and decisions that different teams can understand.
+- **Evaluate the evidence:** use tests, records, and explicit uncertainty to examine whether a proposed change actually works.
+- **Make improvement sustainable:** consider ownership, operational risk, human judgment, and the ability to adapt alongside the intended business benefit.
+
+## Explore the portfolio
+
+The cases use fictional records. Try changing one decision and follow the consequences for the next person. The [business case guide](docs/demo-field-guide.md) includes project sources, technical explanations, release notes and measures for a pilot.
+
+### What is the business promising?
+
+- [Customer operations](https://safetymp.github.io/commerce-reliability-kit/) · The packing team corrects a shipment after a notice is drafted. Who can still get an accurate delivery update today?
+- [Client services](https://safetymp.github.io/Professional-Service-Automation/) · Two project leads have valid work to bill. What happens when their drafts compete for the same client approval?
+- [People operations](https://safetymp.github.io/HR-ERP/) · An employee is about to book a flight. What should HR verify before releasing a change to the leave portal?
+
+### Where should authority sit?
+
+- [Service delivery](https://safetymp.github.io/FidusGate/#/case) · An AI assistant can draft a scheduling fix. Can it also change the rules that govern its own work?
+- [Operations leadership](https://safetymp.github.io/CorpOS/) · A customer needs a credit. Who can authorize a restart that affects every other customer?
+- [Data stewardship](https://safetymp.github.io/Healthcare-Data-Exchange/) · Three teams need different parts of a record. Can each complete its work with fewer personal details?
+
+### When should a decision be reopened?
+
+- [Treasury](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · Two forecasts disagree. Can the CFO use the new figure and still explain the earlier funding decision?
+- [Privacy operations](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · An office blocked access at 09:08. What happened in the eight minutes after permission was withdrawn?
+- [Customer assurance](https://safetymp.github.io/SOC-2/) · Evidence changes after a customer gets an answer. Does the team owe them a correction?
+
+The field guide covers 12 interactive cases and 1 archived written case. [Review the archived handoff](docs/demo-field-guide.md#reviewing-a-changed-release-artifact) · [Evaluate a pilot](docs/README.md) · [See what the project checks establish](docs/lean-coverage.md)
+
+## Connect and contribute
+
+If you're exploring how familiar business problems could be approached differently, I'd enjoy comparing notes. Connect on [LinkedIn (sign-in may be required)](https://www.linkedin.com/in/sage-hart-csp) or explore my model work on [Hugging Face](https://huggingface.co/SafetyMP).
+
+[Contributing](.github/CONTRIBUTING.md) · [Security](.github/SECURITY.md) · [License](LICENSE)
