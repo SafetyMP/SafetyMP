@@ -114,17 +114,28 @@ def exactRoutes (listed expected : List String) : Bool :=
 #guard !exactRoutes ["a", "a"] ["a", "a#operator"]
 #guard !exactRoutes ["a", "a"] ["a", "a"]
 
-/-- Keep the author's positioning and method ahead of the demo directory. -/
+/-- Keep the author's purpose visible, with the full method in the profile. -/
 def hasPositioning (s : String) : Bool :=
   let opening := (s.splitOn "\n## ").head!
-  let beforeCases := (s.splitOn "\n## Explore the portfolio").head!
   opening.contains "**Business Transformation · AI Strategy · Operational Performance**" &&
     opening.contains "I build in public to explore how technology can improve the way organizations work." &&
-    beforeCases.contains "## How I approach the work" &&
+    s.contains "## How I approach the work" &&
     ["Question the process", "Connect business and technology", "Evaluate the evidence",
-     "Make improvement sustainable"].all (fun phrase => beforeCases.contains ("**" ++ phrase))
+     "Make improvement sustainable"].all (fun phrase => s.contains ("**" ++ phrase))
 
 #guard !hasPositioning "# SafetyMP\n\n## Explore the portfolio"
+
+/-- Every case belongs in the visible directory, above the optional biography. -/
+def directDirectory (profile : String) (expected : List String) : Bool := Id.run do
+  let [opening, rest] := profile.splitOn "\n## Choose a demo\n" | return false
+  let directory := (rest.splitOn "<details").head!
+  let rows := (directory.splitOn "\n").filter (·.startsWith "- [")
+  let demos := (targets (String.intercalate "\n" rows)).filter (·.startsWith "https://safetymp.github.io/")
+  return !opening.contains "<details" && !opening.contains "## " &&
+    rows.length == expected.length && exactRoutes demos expected
+
+#guard directDirectory "# Title\n## Choose a demo\n- [Run](https://safetymp.github.io/A/)" ["https://safetymp.github.io/A/"]
+#guard !directDirectory "# Title\n## Choose a demo\n<details>\n- [Run](https://safetymp.github.io/A/)" ["https://safetymp.github.io/A/"]
 
 end Portfolio
 
@@ -162,9 +173,14 @@ def main (args : List String) : IO Unit := do
   let claim := s!"The field guide covers {cases.length - archived} interactive cases and {archived} archived written {archivedNoun}."
   let profile ← IO.FS.readFile "README.md"
   require (hasPositioning profile)
-    "Check the profile opening and approach against the author's positioning before changing the case list"
+    "Check the profile opening and approach against the author's positioning"
   let published := labeledTargets guide "Published demo" ++ labeledTargets guide "Standalone demo"
   let linked := (targets profile).filter (·.startsWith "https://safetymp.github.io/")
   require (exactRoutes linked published) "Each distinct demo must appear exactly once on the profile"
+  require (directDirectory profile published) "Put every live demo in the visible directory above the biography"
+  let active := inventory.filter fun e => e.repo != "SafetyMP" && !e.archived
+  let readmes := active.map fun e => "https://github.com/SafetyMP/" ++ e.repo ++ "/blob/main/README.md"
+  let shortcuts := (targets profile).filter (·.endsWith "/blob/main/README.md")
+  require (exactRoutes shortcuts readmes) "Link each active project README directly in the developer directory"
   require (profile.contains claim) ("Update the profile coverage sentence: " ++ claim)
   IO.println claim
