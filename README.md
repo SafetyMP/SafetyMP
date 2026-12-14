@@ -33,21 +33,21 @@ The cases use fictional records. Make the call, then try the next person’s job
 
 ### What is the business promising?
 
-- [Customer operations](https://safetymp.github.io/commerce-reliability-kit/) · The packing team corrects a shipment after a notice is drafted. Who can still get an accurate delivery update today?
-- [Client services](https://safetymp.github.io/Professional-Service-Automation/) · Two project leads have valid work to bill. What happens when their drafts compete for the same client approval?
+- [Customer operations](https://safetymp.github.io/commerce-reliability-kit/) · Mina needs five lamps by six. Can the shop keep its promise without disappointing the next customer?
+- [Client services](https://safetymp.github.io/Professional-Service-Automation/) · Two teams share one client approval. Should Finance bring them together before the bill goes out?
 - [People operations](https://safetymp.github.io/HR-ERP/) · An employee is about to book a flight. What should HR verify before releasing a change to the leave portal?
 
 ### Where should authority sit?
 
 - [Service delivery](https://safetymp.github.io/FidusGate/#/case) · An AI assistant can draft a scheduling fix. Can it also change the rules that govern its own work?
 - [Operations leadership](https://safetymp.github.io/CorpOS/) · A customer needs a credit. Who can authorize a restart that affects every other customer?
-- [Data stewardship](https://safetymp.github.io/Healthcare-Data-Exchange/) · Three teams need different parts of a record. Can each complete its work with fewer personal details?
+- [Data stewardship](https://safetymp.github.io/Healthcare-Data-Exchange/) · Anna’s study closes its roster today. Which work could move ahead without sharing more than each team needs?
 
 ### When should a decision be reopened?
 
 - [Treasury](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · Two forecasts disagree. Can the CFO use the new figure and still explain the earlier funding decision?
-- [Privacy operations](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · An office blocked access at 09:08. What happened in the eight minutes after permission was withdrawn?
-- [Customer assurance](https://safetymp.github.io/SOC-2/) · Evidence changes after a customer gets an answer. Does the team owe them a correction?
+- [Privacy operations](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · Two offices receive the same rule. When can the director say it is in force, and what can staff tell Anna about her separate withdrawal?
+- [Customer assurance](https://safetymp.github.io/SOC-2/) · Three customer answers depend on earlier reviews. Which promises need a second look when the facts change?
 
 The field guide covers 12 interactive cases and 1 archived written case. [Review the archived handoff](docs/demo-field-guide.md#reviewing-a-changed-release-artifact) · [Evaluate a pilot](docs/README.md) · [See what the project checks establish](docs/lean-coverage.md)
 

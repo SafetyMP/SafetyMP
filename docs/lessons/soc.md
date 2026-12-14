@@ -4,7 +4,9 @@ SOC-2 · Fictional case · [Try the decision](https://safetymp.github.io/SOC-2/)
 
 On Friday, Eastbank Food Co-op will decide whether to expand its routing software to two more depots. Alex wants to know whether two people approved the route file listed in the delivery record. Priya, the supplier’s compliance lead, has two accounts of the same delivery. Yesterday’s report names Route 2. Today’s report names Route 3. Each shows two approvals and a matching file. A driver following the wrong instructions could end up at the wrong store.
 
-A saved answer is useful until the evidence changes. Priya must decide what to correct. Eastbank must decide whether its own drivers and depots are ready for the change.
+Priya has three customer answers to check. Reusing them all saves time but risks leaving a customer with a promise the company can no longer support. Starting every review from scratch costs 45 minutes in this example. Would comparing the old and new records first be worth the effort?
+
+When two answers need full review, each takes 15 minutes. Finding and comparing evidence for all three adds nine minutes at three minutes apiece. That saves six minutes. At eight minutes apiece, the same method takes 54 minutes. A manager should find out how often an answer changes and how hard the evidence is to retrieve before buying a faster way to compare it.
 
 ## How a readiness score became a customer question
 
@@ -30,7 +32,7 @@ Each report connects the reviewed revision, the built file and the deployment re
 
 **[Run the interactive check](https://safetymp.github.io/SOC-2/)**
 
-Compare matching records. Open **Technical** inside the attachment, repeat the same reviewer and then restore two independent approvals. Remove the link to the build or change only the listed route. Return to Priya’s reply. Match Route 2, try a parallel trial at North and then propose switching both depots. Change the device report after both depots have tested the route.
+Compare the three inbox choices. Try five and then eight minutes per comparison. Change Eastbank’s record to the original route. Open **Technical**, repeat the same reviewer and then restore two independent approvals. Change the listed file. Watch the effect on Priya’s queue before deciding what she owes Alex. Test what the drivers actually received separately.
 
 <details>
 <summary>If both approvals match the listed file, can Eastbank expand straight away?</summary>
@@ -43,4 +45,4 @@ The approval record says which file was reviewed. Eastbank must independently ch
 
 The comparison cannot establish which file reached a driver’s device or give an audit opinion.
 
-[Implementation](https://github.com/SafetyMP/SOC-2/blob/3709ca8a3e6613b04a5e50e229222d4b41deae99/demo/reply.mjs) · [Regression test](https://github.com/SafetyMP/SOC-2/blob/3709ca8a3e6613b04a5e50e229222d4b41deae99/demo/reply.test.mjs) · [Release comparison](https://github.com/SafetyMP/SOC-2/blob/3709ca8a3e6613b04a5e50e229222d4b41deae99/demo/release.mjs)
+[Implementation](https://github.com/SafetyMP/SOC-2/blob/0f6ba16f24f3c84d9c81117cf763899e5dfd5ec9/demo/reply.mjs) · [Regression test](https://github.com/SafetyMP/SOC-2/blob/0f6ba16f24f3c84d9c81117cf763899e5dfd5ec9/demo/reply.test.mjs) · [Release comparison](https://github.com/SafetyMP/SOC-2/blob/0f6ba16f24f3c84d9c81117cf763899e5dfd5ec9/demo/release.mjs)

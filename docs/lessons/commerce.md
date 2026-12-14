@@ -2,9 +2,11 @@
 
 Commerce Reliability Kit · Fictional case · [Try the decision](https://safetymp.github.io/commerce-reliability-kit/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
-Mina needs five lamps for tonight’s café opening. At 10:08, the packing team corrects the carton count from five to three. The old count reaches the shop last. If Mina trusts the email waiting in North Quay Lighting’s outbox, she may lose her chance to collect the other two lamps. The shop manager has four drafts to review. Should everyone wait while the team sorts out Mina’s order?
+Mina needs five lamps for tonight’s café opening. At 10:08, the packing team corrects the carton count from five to three. The old count reaches the shop last. If Mina trusts the shop’s shipping notice, she may lose her chance to collect the other two lamps. The shop manager has four drafts to review. Should everyone wait while the team sorts out Mina’s order?
 
-Mina needs five lamps for opening night. A faster notice helps only while she can still change her plans. Try giving her an answer before deciding which other customers should have to wait.
+At four, Mina leaves a message from the café. Three lamps have arrived. She could borrow a pair in another finish, but pickup closes at 4:30. Eight lamps passed inspection, three are promised to other customers, and more buyers are waiting online. What should Jo reserve?
+
+Try listing three online and calling at four. Five tables can be lit at six, at the cost of two possible web sales. Make the same allocation but call at five. The two lamps are still on the shelf. The difference is who owned the call and when they made it. Jo still owes Mina an answer about her original order.
 
 ## How the question changed
 
@@ -30,7 +32,7 @@ The notice check looks for one fulfillment result matching the source and order.
 
 **[Run the interactive check](https://safetymp.github.io/commerce-reliability-kit/)**
 
-Ask packing about the missing lamps. Review all four notices. In **Technical evidence**, reverse the carton messages and then remove a page. The corrected quantity survives reversed arrival. The missing page makes the balance unknown. Restore it and return to Jo’s reply.
+Ask packing and check each notice. Take the four o’clock call. Compare listing three lamps with listing five, then delay the call. In **Technical evidence**, reverse the carton messages and remove a page. The balance in the morning record becomes unknown. The later call is independent evidence of what reached Mina. Restore the page and return to Jo’s reply.
 
 <details>
 <summary>Does one disputed order justify stopping the entire outbox?</summary>
@@ -43,4 +45,4 @@ Oak House has a complete handoff. Holding its notice delays a valid update. Send
 
 The rule evaluates a captured carrier handoff. It cannot authenticate the original scan or establish delivery to the café.
 
-[Implementation](https://github.com/SafetyMP/commerce-reliability-kit/blob/9710c7d9f9e849dbf944ef3653224762f6ba3f8c/packages/core/notice.ts) · [Regression test](https://github.com/SafetyMP/commerce-reliability-kit/blob/9710c7d9f9e849dbf944ef3653224762f6ba3f8c/apps/demo/tests/outbox.test.ts) · [Outbox model](https://github.com/SafetyMP/commerce-reliability-kit/blob/9710c7d9f9e849dbf944ef3653224762f6ba3f8c/apps/demo/src/outbox.ts)
+[Implementation](https://github.com/SafetyMP/commerce-reliability-kit/blob/dc6e4f3b02bbb3642492b0582c0d155b5ae86487/packages/core/notice.ts) · [Regression test](https://github.com/SafetyMP/commerce-reliability-kit/blob/dc6e4f3b02bbb3642492b0582c0d155b5ae86487/apps/demo/tests/outbox.test.ts) · [Outbox model](https://github.com/SafetyMP/commerce-reliability-kit/blob/dc6e4f3b02bbb3642492b0582c0d155b5ae86487/apps/demo/src/outbox.ts) · [Customer callback](https://github.com/SafetyMP/commerce-reliability-kit/blob/dc6e4f3b02bbb3642492b0582c0d155b5ae86487/apps/demo/src/Outbox.tsx)
