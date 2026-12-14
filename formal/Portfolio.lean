@@ -178,5 +178,9 @@ def main (args : List String) : IO Unit := do
   let linked := (targets profile).filter (·.startsWith "https://safetymp.github.io/")
   require (exactRoutes linked published) "Each distinct demo must appear exactly once on the profile"
   require (directDirectory profile published) "Put every live demo in the visible directory above the biography"
+  let active := inventory.filter fun e => e.repo != "SafetyMP" && !e.archived
+  let readmes := active.map fun e => "https://github.com/SafetyMP/" ++ e.repo ++ "/blob/main/README.md"
+  let shortcuts := (targets profile).filter (·.endsWith "/blob/main/README.md")
+  require (exactRoutes shortcuts readmes) "Link each active project README directly in the developer directory"
   require (profile.contains claim) ("Update the profile coverage sentence: " ++ claim)
   IO.println claim

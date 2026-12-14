@@ -32,6 +32,17 @@ Each fictional case puts you in charge of a decision. Choose **Technical** insid
 [Investment meeting](docs/lessons/README.md#would-you-fund-the-next-month) · [Business cases and technical guides](docs/demo-field-guide.md) · [Project stories](docs/lessons/README.md)
 
 <details>
+<summary>For developers · Open a project README</summary>
+
+Each README explains the implementation, its limits and how to run the tests.
+
+- **Operations and AI** · [Agentic-Process-Safety](https://github.com/SafetyMP/Agentic-Process-Safety/blob/main/README.md) · [FidusGate](https://github.com/SafetyMP/FidusGate/blob/main/README.md) · [CorpOS](https://github.com/SafetyMP/CorpOS/blob/main/README.md) · [Autonomous-EHS-Management](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/README.md)
+- **Finance and customers** · [Financial-Digital-Twin-Compliance](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/main/README.md) · [Professional-Service-Automation](https://github.com/SafetyMP/Professional-Service-Automation/blob/main/README.md) · [commerce-reliability-kit](https://github.com/SafetyMP/commerce-reliability-kit/blob/main/README.md) · [SOC-2](https://github.com/SafetyMP/SOC-2/blob/main/README.md)
+- **People and healthcare** · [HR-ERP](https://github.com/SafetyMP/HR-ERP/blob/main/README.md) · [Asclepius](https://github.com/SafetyMP/Asclepius/blob/main/README.md) · [Healthcare-Data-Exchange](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/main/README.md) · [healthcare-policy](https://github.com/SafetyMP/healthcare-policy/blob/main/README.md)
+
+</details>
+
+<details>
 <summary>About Sage Hart and how I approach the work</summary>
 
 My background in operations and risk management across logistics, manufacturing, and life sciences taught me that better outcomes often start by questioning familiar processes. I'm now pursuing my MBA at Washington University's Olin Business School (Class of 2027) and working on AI-enabled business transformation.
