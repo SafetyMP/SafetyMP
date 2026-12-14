@@ -10,7 +10,11 @@ gh api --paginate 'users/SafetyMP/repos?type=owner&per_page=100' \
 lean --run formal/Portfolio.lean /tmp/safetymp-public.tsv
 ```
 
-The check parses the inline links in each level-two case section. Each active case needs a source repository, distinct demo and technical-guide URLs under its expected project site, and a checked-in preview. The healthcare-policy exercise shares the Healthcare Data Exchange site. Archived entries need an archived written case. The source repository names must match the inventory with multiplicity. Lean proves that this comparison preserves the number of appearances of every repository. Pull requests check both the snapshot and GitHub's public inventory. Update the snapshot and guide together when the portfolio changes.
+The check parses the inline links in each level-two case section. Each active case needs a source repository, a demo on its expected project site, a written technical guide in its own repository, and a checked-in preview. The healthcare-policy exercise shares the Healthcare Data Exchange site. Archived entries need an archived written case. The source repository names must match the inventory with multiplicity. Lean proves that this comparison preserves the number of appearances of every repository. Pull requests check both the snapshot and GitHub's public inventory. Update the snapshot and guide together when the portfolio changes.
+
+The story index and guide must each link every case story once. Each story must point to the same case as the guide and cite a revision of its own project. The check verifies the link patterns. Confirm the underlying evidence by reading the referenced revision.
+
+The profile check also looks for the November 30 positioning, opening purpose and four principles before the directory. It guards against an example accidentally replacing the introduction. For an intentional change to the author’s positioning, update the corresponding phrases in `hasPositioning` alongside the profile. This text check cannot assess the quality of the narrative.
 
 The profile must list each distinct case URL exactly once, including the operator exercise on the shared healthcare site. The release link must point to the repository that owns the case. Regression examples reject duplicate URLs and a missing second exercise. The checker validates link targets as text. Live availability, rendered behavior, business outcomes and proofs within the linked projects require their own evidence.
 
