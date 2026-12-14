@@ -2,7 +2,7 @@
 
 ## December 13, 2026
 
-The [public inventory](https://github.com/SafetyMP?tab=repositories) still matches the [recorded list](../formal/public-repositories.tsv). It includes the profile, 12 active project repositories and one archive. The [profile](../README.md) now links directly to all 13 projects. The [documentation guide](README.md) separates the published cases from earlier review builds and the [walkthrough review](reviews/audience-audit.md).
+The [public inventory](https://github.com/SafetyMP?tab=repositories) still matches the [recorded list](../../formal/public-repositories.tsv). It includes the profile, 12 active project repositories and one archive. The [profile](../../README.md) now links directly to all 13 projects. The [documentation guide](../README.md) separates the published cases from earlier review builds and the [walkthrough review](walkthrough.md).
 
 Eleven public sites host twelve interactive cases. Healthcare Data Exchange hosts the gateway operator exercise for healthcare-policy. The field guide starts with the current decision in each demo and links to earlier exercises separately. The archived site release example can be reviewed in the guide without running the harness. The linked screenshots illustrate the setting and can differ from the latest controls.
 
@@ -10,11 +10,11 @@ The published demo entry points responded to HTTP requests during this review. T
 
 ## November 23, 2026
 
-The [field guide](demo-field-guide.md) covers twelve interactive cases and one archived written exercise. Ten GitHub Pages sites serve eleven cases. Healthcare Data Exchange hosts both the data steward’s disclosure desk and the healthcare-policy operator’s withdrawal case. Each has a separate entry point and technical guide. PSA’s standalone billing case runs in the browser. Running a signed-in transaction requires the local application and database. [Public repository inventory](https://github.com/SafetyMP?tab=repositories)
+The [field guide](../demo-field-guide.md) covers twelve interactive cases and one archived written exercise. Ten GitHub Pages sites serve eleven cases. Healthcare Data Exchange hosts both the data steward’s disclosure desk and the healthcare-policy operator’s withdrawal case. Each has a separate entry point and technical guide. PSA’s standalone billing case runs in the browser. Running a signed-in transaction requires the local application and database. [Public repository inventory](https://github.com/SafetyMP?tab=repositories)
 
 Each case links to the project README where readers can locate its implementation and tests. The screenshots show the starting records or business context. The sponsor questions describe proposed tests. The cost and time assumptions are illustrative.
 
-The packaged builds in `docs/review-builds/` identify the upstream commits and licenses used in the earlier draft review. PSA’s standalone link is pinned to its verified portfolio build. When a product ships, check the public opening, make a decision and follow it into the technical guide before updating its entry.
+The packaged builds in `docs/archive/builds/` identify the upstream commits and licenses used in the earlier draft review. PSA’s standalone link is pinned to its verified portfolio build. When a product ships, check the public opening, make a decision and follow it into the technical guide before updating its entry.
 
 ### Sources for distinguishing the work
 
@@ -27,7 +27,7 @@ The packaged builds in `docs/review-builds/` identify the upstream commits and l
 
 ## November 22, 2026
 
-The public GitHub inventory contains 14 repositories. Eleven have their own demos, including APS. Nine of those projects use GitHub Pages. CorpOS and Professional Service Automation provide local applications. The remaining repositories are this profile, the healthcare policy mirror and the archived Corporate/Site Harness. The [demo field guide](demo-field-guide.md) connects those entry points to decisions a visitor can investigate. Its suggested pilot measures are hypotheses. Each project's published README describes the software available on its default branch. [Public repository inventory](https://github.com/SafetyMP?tab=repositories)
+The public GitHub inventory contains 14 repositories. Eleven have their own demos, including APS. Nine of those projects use GitHub Pages. CorpOS and Professional Service Automation provide local applications. The remaining repositories are this profile, the healthcare policy mirror and the archived Corporate/Site Harness. The [demo field guide](../demo-field-guide.md) connects those entry points to decisions a visitor can investigate. Its suggested pilot measures are hypotheses. Each project's published README describes the software available on its default branch. [Public repository inventory](https://github.com/SafetyMP?tab=repositories)
 
 ## November 14, 2026
 
@@ -71,5 +71,5 @@ Source review establishes what the public repositories document and implement. L
 
 For this refresh, independent documentation review found no blocking issues. GitHub's Markdown renderer preserved the five featured projects, six-row directory, and all README links; local document targets resolved and `git diff --check` passed. All 64 existing GitHub, GitHub Docs, and demo destinations returned HTTP 200. LinkedIn returned its automated-access status 999, so the existing contact URL was retained without claiming automated verification. The newly added source-notes page is verified after publication.
 
-For future refreshes, follow [Contributing](../CONTRIBUTING.md), recheck public visibility and archive status, and update this snapshot only after reconciling the inventory.
+For future refreshes, follow [Contributing](../../.github/CONTRIBUTING.md), recheck public visibility and archive status, and update this snapshot only after reconciling the inventory.
 

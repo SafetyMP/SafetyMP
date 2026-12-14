@@ -1,6 +1,6 @@
 # Can visitors learn enough to make the next decision?
 
-These cases follow the operating user from a specific incident to the evidence they need, the action they can take and the investment their sponsor would have to justify. The first tables below retain the business walkthroughs. The implementation table follows the visitor's selected case into each proposed technical view. This is an inspection of rendered software, fixtures and replay outcomes. Whether practitioners learn, enjoy exploring or save time requires a participant study. [Case screens, drafts and industry sources](../demo-field-guide.md)
+These cases follow the operating user from a specific incident to the evidence they need, the action they can take and the investment their sponsor would have to justify. The first tables below retain the business walkthroughs. The implementation table follows the visitor's selected case into each proposed technical view. This is an inspection of rendered software, fixtures and replay outcomes. Whether practitioners learn, enjoy exploring or save time requires a participant study. [Current case guide](../demo-field-guide.md)
 
 ## Comparison with the APS case
 
