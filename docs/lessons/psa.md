@@ -4,7 +4,9 @@ Professional Service Automation · Fictional case · [Try the decision](https://
 
 At 8 a.m. Friday, the client accepts half of a $60,000 project. At 10, the client corrects that figure to 35%. Jo has a $6,000 draft based on an earlier sign-off. Sam has $4,000 against the morning version. The firm has already issued $18,000. Each lead can explain the work. Who can explain the combined bill to the client?
 
-Separate reviews can make both drafts look reasonable. A shared review lets the leads find the conflict while they can still change the bill. The controller needs to know how much accepted work would be delayed by holding everything.
+The decision is when to bring the teams together. At eleven the client could be looking at a $7,000 excess. A blanket hold would make $3,000 of accepted work wait for another cycle. Meeting at ten gives the controller a third option.
+
+A proportional split can still be wrong. Splitting the $3,000 in proportion to the original drafts gives Sam $1,200. He can substantiate only $1,100. Jo can substantiate $1,900. Until the leads compare their work, a correct total hides two errors. A spreadsheet and a meeting may be enough if everyone works from the same signed order.
 
 The [original product scope](https://github.com/SafetyMP/Professional-Service-Automation/commit/276e44314a43a1fd27b691f161da22ff365731f9) covered everything from resource allocation to time approval. [Contract billing](https://github.com/SafetyMP/Professional-Service-Automation/commit/94ecd16bedd23a8f4bcb9c46bba83ae0a22db0ee) introduced a different question. A consultant can spend another week on a job without changing what the customer has accepted. The [September repositioning](https://github.com/SafetyMP/Professional-Service-Automation/commit/cc19fdc0e16aeff16c5a15ef7dcc1bcdb664ddb6) made timesheets one input to a larger investigation of how a firm turns work into billings.
 
@@ -24,7 +26,7 @@ The register stores money in integer cents. For WD-14, approval A3 covers 35% of
 
 **[Run the interactive check](https://safetymp.github.io/Professional-Service-Automation/)**
 
-Read the client correction. Split the remaining approval and ask both leads about scope. Move $100 from Sam to Jo and compare the draft order reference with the signed one. In **Technical**, reduce approval by one basis point, or 0.01 percentage points. The same split is $6 over. Restore approval and check that the Finance handoff survives.
+Choose **Send both drafts**. Compare the client response with **Hold both drafts** and **Review together**. Ask Jo and Sam about scope. Match the confirmed work and compare the draft order with the signed one. In **Technical**, reduce approval by one basis point, or 0.01 percentage points. The same split is $6 over. Restore approval and check that the Finance handoff survives.
 
 <details>
 <summary>Can Finance send any two drafts that add to $3,000?</summary>
@@ -37,4 +39,4 @@ The $1,800 and $1,200 split fits the total. In the exercise Sam can substantiate
 
 The calculation verifies headroom. Finance and both owners must confirm which work the agreement covers. No invoice is posted.
 
-[Implementation](https://github.com/SafetyMP/Professional-Service-Automation/blob/614a98457baf5361db93e86258a2c922aa3918b2/lib/billing/review-register.ts) · [Regression test](https://github.com/SafetyMP/Professional-Service-Automation/blob/614a98457baf5361db93e86258a2c922aa3918b2/tests/rebill-plan.test.ts) · [Example register](https://github.com/SafetyMP/Professional-Service-Automation/blob/614a98457baf5361db93e86258a2c922aa3918b2/src/app/case/queue/register.json)
+[Implementation](https://github.com/SafetyMP/Professional-Service-Automation/blob/d4c6d564b4951890f8ea3d6d3003ad9d8e0458a7/lib/billing/review-register.ts) · [Regression test](https://github.com/SafetyMP/Professional-Service-Automation/blob/d4c6d564b4951890f8ea3d6d3003ad9d8e0458a7/tests/rebill-plan.test.ts) · [Example register](https://github.com/SafetyMP/Professional-Service-Automation/blob/d4c6d564b4951890f8ea3d6d3003ad9d8e0458a7/src/app/case/queue/register.json) · [Client response](https://github.com/SafetyMP/Professional-Service-Automation/blob/d4c6d564b4951890f8ea3d6d3003ad9d8e0458a7/src/app/case/plan/rebill-plan.tsx) · [Controller exercise test](https://github.com/SafetyMP/Professional-Service-Automation/blob/d4c6d564b4951890f8ea3d6d3003ad9d8e0458a7/e2e/rebill-plan.spec.ts)

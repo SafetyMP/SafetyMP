@@ -22,15 +22,15 @@
 
 **Customer operations** · [Commerce Reliability Kit](https://github.com/SafetyMP/commerce-reliability-kit)
 
-Customers are waiting for dispatch notices. A checkout record can disagree with the packing record. Release the entire batch, then check the orders individually. Find the customers who can get an accurate answer now.
+Mina opens her café at six. Her order was for five lamps. The packing team says the carrier took three. An accurate shipping notice is useful only if someone calls her while she can still collect the missing pair.
 
-Mina needs five lamps for opening night. A faster notice helps only while she can still change her plans. Try giving her an answer before deciding which other customers should have to wait.
+You’re Jo. Decide when to return Mina’s call. Try letting it wait, then call back and decide which stock the shop can promise without breaking its word to another customer.
 
 [Read the story · The price of an early promise](lessons/commerce.md) · [Technical breakdown](lessons/commerce.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Review how often a notice needed a correction and how long verified customers waited. Count unresolved orders separately.
+Count false promises, missed callbacks and customers left waiting despite a complete order. Compare a better packing handoff with a change to the notices.
 
 [Published demo](https://safetymp.github.io/commerce-reliability-kit/) · [Technical guide](https://github.com/SafetyMP/commerce-reliability-kit/blob/main/docs/guides/demo-guide.md) · [Opening screen](demo-previews/commerce-reliability-kit.jpg) · [Latest release](https://github.com/SafetyMP/commerce-reliability-kit/releases/latest)
 
@@ -38,15 +38,15 @@ Review how often a notice needed a correction and how long verified customers wa
 
 **Procurement** · [Agentic Process Safety](https://github.com/SafetyMP/Agentic-Process-Safety)
 
-Production needs parts. The supplier can change the terms between approval and dispatch. Compare rechecking the order with stopping every purchase. Which policy protects the buyer without holding up valid work?
+A buyer approved 24 bearings for Thursday. The supplier changed its price while an AI assistant was waiting to place the order. A new quote and a late order can each cost the plant money.
 
-Purchasing has two ways to protect Thursday’s run. A buyer can check every order again, or the existing system can return just the exceptions. Try both before deciding what discretion an AI assistant should have.
+Try the same eleven orders under three rules. Then reserve stock and see whether the delay still threatens production. Would a check in the purchasing system do enough on its own?
 
 [Read the story · The second between permission and purchase](lessons/aps.md) · [Technical breakdown](lessons/aps.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Count unacceptable orders sent and valid orders held per 100 decisions. Track resubmissions separately so duplicate orders stay visible.
+Track purchases on the wrong terms, valid orders that miss their need date and duplicate commitments. Compare the assistant with a buyer using the same rule.
 
 [Published demo](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical guide](https://github.com/SafetyMP/Agentic-Process-Safety/blob/main/docs/DISPATCH_BOUNDARY_EVALUATION.md) · [Opening screen](demo-previews/Agentic-Process-Safety.jpg) · [Latest release](https://github.com/SafetyMP/Agentic-Process-Safety/releases/latest)
 
@@ -54,15 +54,15 @@ Count unacceptable orders sent and valid orders held per 100 decisions. Track re
 
 **Client services** · [Professional Service Automation](https://github.com/SafetyMP/Professional-Service-Automation)
 
-Two teams want to bill $10,000 on Friday. The client now accepts only $3,000 beyond what has already been billed. Compare holding both requests with splitting the remaining allowance. Which owner needs to revise a draft?
+An hour before billing, the client cuts the amount it will accept. Two project leads have $10,000 in drafts. Each lead can defend a draft. The client expects the firm to explain the total.
 
-Separate reviews can make both drafts look reasonable. A shared review lets the leads find the conflict while they can still change the bill. The controller needs to know how much accepted work would be delayed by holding everything.
+As controller, decide when the leads should compare their claims. See what the client would challenge if both drafts went out. Then see what the firm would delay by holding everything.
 
 [Read the story · Two project leads, one client promise](lessons/psa.md) · [Technical breakdown](lessons/psa.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Track valid billing delayed at month end alongside credits issued for overbilling. Check collection separately.
+Compare joint review with the current spreadsheet. Count disputed dollars, accepted work held back and time to agree on a corrected bill. Measure collection separately.
 
 [Published demo](https://safetymp.github.io/Professional-Service-Automation/) · [Technical guide](https://github.com/SafetyMP/Professional-Service-Automation/blob/main/docs/guides/rebilling.md) · [Opening screen](demo-previews/Professional-Service-Automation.jpg) · [Latest release](https://github.com/SafetyMP/Professional-Service-Automation/releases/latest)
 
@@ -70,15 +70,15 @@ Track valid billing delayed at month end alongside credits issued for overbillin
 
 **Treasury** · [Financial Digital Twin](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance)
 
-The bank has €92 million available to cover €100 million due. One forecast closes the gap. A second forecast challenges it. Decide what to tell the CFO and compare your brief with one based on the last file received.
+Treasury changes the same forecast twice. The CFO could borrow too much and pay needless interest, or too little and leave payments uncovered.
 
-A forecast that refreshes faster can leave the next reviewer less certain. The test is whether Treasury can revise a figure without losing the basis for an earlier decision.
+The bank keeps a working copy of its funding position. Go back to the meeting, then change which earlier forecast the last update replaces. Can another reviewer defend a different figure from the very same amounts?
 
 [Read the story · What the CFO knew at 10:00](lessons/finance.md) · [Technical breakdown](lessons/finance.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Count corrections made after the meeting and time to reconcile each revision. Count exposure separately from savings.
+Compare the working history with a checklist. Track unsupported figures, valid corrections held back and time to reconstruct the original decision. A funding gap is exposure, not savings.
 
 [Published demo](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [Technical guide](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/main/docs/LIQUIDITY-CORRECTION-REVIEW.md) · [Opening screen](demo-previews/Financial-Digital-Twin-Compliance.jpg) · [Latest release](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/releases/latest)
 
@@ -86,15 +86,15 @@ Count corrections made after the meeting and time to reconcile each revision. Co
 
 **People operations** · [HR ERP](https://github.com/SafetyMP/HR-ERP)
 
-A ten-day request takes 80 hours. One view shows 88 hours, another 72. Work out what an employee could reasonably plan, then change the number of days to find when the discrepancy matters.
+Alex wants to book a flight. The leave portal shows a balance dated four days in the future. The team usually checks one employee’s request before releasing an update.
 
-Alex’s trip can fit even when the portal selected the wrong statement. A release approver must decide which tests to repeat when an assistant changes more than one part of the process.
+Shorten the trip by a day. Now the trip fits, even with the wrong statement. Change the order of two managers’ responses and decide what else HR must test before the update goes live.
 
 [Read the story · Before Alex books the flight](lessons/hr.md) · [Technical breakdown](lessons/hr.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Track disputed statements that change a request outcome and the time needed to trace each one. Leave approval stays with the employer.
+Compare missed errors and unnecessary delays against the time reviewers spend. A pilot budget never approves a software change.
 
 [Published demo](https://safetymp.github.io/HR-ERP/) · [Technical guide](https://github.com/SafetyMP/HR-ERP/blob/main/demo/README.md) · [Opening screen](demo-previews/HR-ERP.jpg) · [Latest release](https://github.com/SafetyMP/HR-ERP/releases/latest)
 
@@ -102,15 +102,15 @@ Track disputed statements that change a request outcome and the time needed to t
 
 **Site operations** · [Autonomous EHS](https://github.com/SafetyMP/Autonomous-EHS-Management)
 
-Two shifts report on the same corrective action. A new concern arrives after the initial reports. Decide who needs a follow-up at each handoff. Compare your requests with a tracker that carries earlier answers forward.
+Maintenance finished a repair. Two people signed the log, but one crew saw the line only while it was idle. Maya has one shift left to get the missing account.
 
-The fastest way to fill a shift log is to count signatures. The coordinator has a different job. Find out which observation is still missing and keep a named owner on the concern until someone resolves it.
+Make the calls, then follow a late dispute through a fresh review. Change the number of reviews to see when the existing tracker costs less.
 
 [Read the story · The repair is finished. What should the next shift check?](lessons/ehs.md) · [Technical breakdown](lessons/ehs.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Count duplicate requests and late concerns missed per handoff. The example concerns record review only. Site staff retain responsibility for real work.
+Count repeated calls and concerns left without an owner. Time the work through the last review. Site staff retain responsibility for the actual repair.
 
 [Published demo](https://safetymp.github.io/Autonomous-EHS-Management/) · [Technical guide](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/github-pages-demo.md) · [Opening screen](demo-previews/Autonomous-EHS-Management.jpg) · [Latest release](https://github.com/SafetyMP/Autonomous-EHS-Management/releases/latest)
 
@@ -118,15 +118,15 @@ Count duplicate requests and late concerns missed per handoff. The example conce
 
 **Clinic administration** · [Asclepius](https://github.com/SafetyMP/Asclepius)
 
-Willow Clinic needs a written reply from a specialist. A scheduled visit is the first of three updates about Maya. Choose when to stop following up for a particular report. Use the coaching feedback to distinguish closing too soon from contacting a clinic again unnecessarily.
+Willow Clinic wants to cut the time mentors spend training new coordinators. Removing a name from the call list too soon can leave a specialist’s report missing.
 
-Clearing names from the call list can look like progress. A supervisor needs to know whether staff can recognize the right letter on a case they have never seen.
+Follow Maya’s appointment and letters. Next, try Nora’s unfamiliar case. Would a one-page guide teach the distinction as well?
 
 [Read the story · Three messages and one call the next shift can skip](lessons/asclepius.md) · [Technical breakdown](lessons/asclepius.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Use new fictional cases for the second round. Score premature closures and redundant follow-ups separately. Clinical review remains outside the exercise.
+Check premature closures and repeat calls separately on new cases. Include mentor time. Clinical review remains outside the exercise.
 
 [Published demo](https://safetymp.github.io/Asclepius/) · [Technical guide](https://github.com/SafetyMP/Asclepius/blob/main/docs/adr/0014-referral-filing-rule.md) · [Opening screen](demo-previews/Asclepius.jpg) · [Latest release](https://github.com/SafetyMP/Asclepius/releases/latest)
 
@@ -134,15 +134,15 @@ Use new fictional cases for the second round. Score premature closures and redun
 
 **Data stewardship** · [Healthcare Data Exchange](https://github.com/SafetyMP/Healthcare-Data-Exchange)
 
-Several teams ask for information under the same consent. Decide what each team needs for its purpose. Look for a narrower response that lets a team compare record numbers but leaves the name check unfinished.
+Anna’s study coordinator needs to check her age by noon or Anna waits a month. Two other teams have different jobs and different limits on what they can receive.
 
-Start with the job each team has to finish. A large packet may expose unnecessary details. A smaller one may leave the recipient unable to do the work.
+Try a checklist, then change how long the exchange takes. Try the receiving team’s job. Which delays can you prevent, and which requests must wait?
 
 [Read the story · Would two more identifiers help anyone finish the work?](lessons/exchange.md) · [Technical breakdown](lessons/exchange.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Count requests completed with fewer fields, unnecessary disclosures and avoidable refusals. Synthetic examples cannot establish legal compliance.
+Count tasks completed within permission, avoidable delays and disclosures outside the agreement. A justified refusal can be the right outcome.
 
 [Published demo](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical guide](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/main/docs/exchange-operations.md) · [Opening screen](demo-previews/Healthcare-Data-Exchange.jpg) · [Latest release](https://github.com/SafetyMP/Healthcare-Data-Exchange/releases/latest)
 
@@ -150,15 +150,15 @@ Count requests completed with fewer fields, unnecessary disclosures and avoidabl
 
 **Privacy operations** · [healthcare-policy](https://github.com/SafetyMP/healthcare-policy)
 
-At 09:00 Anna withdrew permission for researchers to see her record. At 09:08 the system refused a request. Can the privacy officer close the inquiry? Check what happened in the intervening eight minutes.
+The network can publish a research rule once. The director still has to ask which offices put it into use. Anna’s separate decision to withdraw permission raises a second question. What did staff actually receive?
 
-Anna wants to know what happened after she changed her mind. A central update is only the start of the answer. The privacy lead needs evidence from each place that could still act on her information.
+Compare updating each system with sharing a single rule. Follow up on the office still using an earlier version. Then reconstruct the eight minutes after Anna’s withdrawal.
 
 [Read the story · Eight minutes after withdrawal](lessons/policy.md) · [Technical breakdown](lessons/policy.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Measure how long it takes to confirm what each system did after permission ended. Healthcare Data Exchange hosts this exercise for the team that publishes the rules.
+Compare total staff time for the same change across the same offices. Count missing confirmations and unresolved earlier copies separately. Healthcare Data Exchange hosts this exercise.
 
 [Published demo](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · [Technical guide](https://github.com/SafetyMP/healthcare-policy/blob/main/docs/operations/exchange-operations.md) · [Opening screen](demo-previews/healthcare-policy.jpg) · [Latest release](https://github.com/SafetyMP/healthcare-policy/releases/latest)
 
@@ -166,15 +166,15 @@ Measure how long it takes to confirm what each system did after permission ended
 
 **Operations leadership** · [CorpOS](https://github.com/SafetyMP/CorpOS)
 
-A missing $49 credit leads to a proposed restart that could interrupt every customer’s payments. One voter goes off duty before the second vote. Compare keeping the votes with checking who is still in charge. Find a case where stopping all work also carries a cost.
+Ada’s $49 credit is missing. A restart could interrupt checkout for every customer. The decision depends on whether other payments are failing too.
 
-Start with the complaint that brought everyone together. If billing is healthy, a restart could disrupt every customer and still leave Ada waiting. If failures are spreading, tracing only her credit misses the wider problem.
+Compare the two reports. If you propose a restart, check who is still on duty when the second vote arrives. Then decide what Support can honestly tell Ada.
 
 [Read the story · The $49 decision that could interrupt every payment](lessons/corp.md) · [Technical breakdown](lessons/corp.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Separate invalid authorizations from actual restarts and record delay on valid requests. Simulated histories show possibilities, not incident rates.
+Count premature restarts, valid work held up and credits actually confirmed. Compare with a ticket that names the current voters and the owner of Ada’s call.
 
 [Published demo](https://safetymp.github.io/CorpOS/) · [Technical guide](https://github.com/SafetyMP/CorpOS/blob/main/docs/guides/approval-replay.md) · [Opening screen](demo-previews/CorpOS.jpg) · [Latest release](https://github.com/SafetyMP/CorpOS/releases/latest)
 
@@ -182,15 +182,15 @@ Separate invalid authorizations from actual restarts and record delay on valid r
 
 **Customer assurance** · [SOC-2](https://github.com/SafetyMP/SOC-2)
 
-Eastbank may add two more depots on Friday. Yesterday’s route confirmation now conflicts with an updated delivery record. Decide whether yesterday’s statement still holds, then see how the response changes if the customer already received it.
+Priya told Eastbank that two people approved the route file. The delivery record changed overnight. Which customers need a correction before Friday?
 
-A saved answer is useful until the evidence changes. Priya must decide what to correct. Eastbank must decide whether its own drivers and depots are ready for the change.
+Compare reusing previous replies with reviewing all of them. Change the evidence behind one answer. Then take the customer’s seat and decide whether its own depots are ready.
 
 [Read the story · What happens to yesterday’s assurance?](lessons/soc.md) · [Technical breakdown](lessons/soc.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Review the time to correct unsupported claims and the number of valid responses delayed. The exercise supplies no audit opinion.
+Count missed corrections, unnecessary reviews and staff time. A supported reply tells the customer what was approved. The customer still needs evidence of what its drivers received.
 
 [Published demo](https://safetymp.github.io/SOC-2/) · [Technical guide](https://github.com/SafetyMP/SOC-2/blob/main/docs/release-evidence.md) · [Opening screen](demo-previews/SOC-2.jpg) · [Latest release](https://github.com/SafetyMP/SOC-2/releases/latest)
 
@@ -198,15 +198,15 @@ Review the time to correct unsupported claims and the number of valid responses 
 
 **Service delivery** · [FidusGate](https://github.com/SafetyMP/FidusGate)
 
-A scheduling error sends two crews to one customer. The fix comes with a change to what a software assistant can do. Would you risk using both changes tonight or keep calling crews to check for duplicates? Compare the permission record with a separate account of what happened.
+A team wants to fix double bookings. Its proposed update would also change the rules governing the AI assistant that helped write it. Maya has to decide who gets to change those rules.
 
-Dispatchers can call both crews today. A scheduling fix could save that work tomorrow. The release lead needs a way to separate the useful change from a change to who has authority.
+Challenge the team’s account. Separate the scheduling proposal and check whether the right person approved it. Follow any conflict between permission and action to an investigator.
 
 [Read the story · Two crews, one job and a disputed release](lessons/fidus.md) · [Technical breakdown](lessons/fidus.md#technical-breakdown)
 
 **What to measure in a pilot**
 
-Count unsupported release decisions and dispatcher time spent checking appointments. Treat missing execution evidence as unknown. A signed decision alone cannot establish responsibility.
+Compare missed contradictions, useful changes delayed and time to identify the right owner. Count dispatch calls and late visits separately when evaluating the scheduling fix.
 
 [Published demo](https://safetymp.github.io/FidusGate/#/case) · [Technical guide](https://github.com/SafetyMP/FidusGate/blob/main/docs/guides/protected-change-review.md) · [Opening screen](demo-previews/FidusGate.jpg) · [Latest release](https://github.com/SafetyMP/FidusGate/releases/latest)
 

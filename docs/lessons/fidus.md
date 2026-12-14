@@ -2,11 +2,11 @@
 
 FidusGate · Fictional case · [Try the decision](https://safetymp.github.io/FidusGate/#/case) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
-Two crews are heading to the same customer. A dispatcher catches the booking error by phone. Tonight’s software update could prevent a repeat, but it also changes the permissions of the AI assistant that helps write software. A teammate says the assistant had permission to change those rules. The signed record says the request was denied.
+Two crews are heading to the same customer. A dispatcher catches the booking error by phone. Tonight’s software update could prevent a repeat, but it also changes the permissions of the AI assistant that helps write software. A teammate says the assistant had permission to change those rules. Maya can check that claim against the original decision and an independent account of what happened.
 
-Dispatchers can call both crews today. A scheduling fix could save that work tomorrow. The release lead needs a way to separate the useful change from a change to who has authority.
+Maya can ask for the scheduling fix on its own and give responsibility for the disputed change to an investigator. Holding everything could delay a useful fix. Letting the two changes travel together could give the assistant authority nobody approved.
 
-Maya owns the release. Waiting keeps dispatchers calling crews through another shift. Shipping could put a disputed change into service. Then a second reviewer approves the latest version. Has that settled the matter? What if an independent record shows the denied request actually ran?
+Try again at eight the next morning. If the scheduling fix comes back alone with an independent review of that exact change, Maya can consider it. Yesterday’s approval of a different proposal leaves her without that option. Either way, someone still has to investigate the disputed action. Measure how long it takes to put that question in qualified hands. Track the effect on late visits separately.
 
 ## The evidence that changed the product
 
@@ -28,7 +28,7 @@ The reviewer matches the repository, change number, revision, path and request I
 
 **[Run the interactive check](https://safetymp.github.io/FidusGate/#/case)**
 
-Check the unrelated request and then FG-1048. In **Technical · Inspect signatures**, compare the forwarded copy with the original denial. Return to dispatch and choose a crew. Follow the timing through the call to the affected customer.
+Hold both changes. Compare the unrelated request with FG-1048. Check the current review and the separate record of what happened. Try **Separate the decisions**, then vary the morning proposal. Assign the investigation. In **Technical · Inspect signatures**, compare the forwarded copy with the original denial. Return to dispatch. Which customer needs a call?
 
 <details>
 <summary>Does a denial establish that the assistant did nothing?</summary>
@@ -41,4 +41,4 @@ The decision records permission. A separate observation of execution can contrad
 
 The example reconstructs a fictional request. A denial alone cannot establish what ran, and evidence that something ran cannot identify its author without further records.
 
-[Implementation](https://github.com/SafetyMP/FidusGate/blob/edc52b5a6680a24bc951d16e0d0ab76a980102fb/apps/admin-dashboard/src/demo/release-review/review.ts) · [Regression test](https://github.com/SafetyMP/FidusGate/blob/edc52b5a6680a24bc951d16e0d0ab76a980102fb/apps/admin-dashboard/src/demo/release-review/BusinessCase.test.tsx) · [Case inputs](https://github.com/SafetyMP/FidusGate/blob/edc52b5a6680a24bc951d16e0d0ab76a980102fb/apps/admin-dashboard/src/demo/release-review/maya.ts)
+[Implementation](https://github.com/SafetyMP/FidusGate/blob/8a0a26a5697c97d8e36319c5a88c30ad625744ac/apps/admin-dashboard/src/demo/release-review/review.ts) · [Regression test](https://github.com/SafetyMP/FidusGate/blob/8a0a26a5697c97d8e36319c5a88c30ad625744ac/apps/admin-dashboard/src/demo/release-review/BusinessCase.test.tsx) · [Case inputs](https://github.com/SafetyMP/FidusGate/blob/8a0a26a5697c97d8e36319c5a88c30ad625744ac/apps/admin-dashboard/src/demo/release-review/maya.ts) · [Morning decision](https://github.com/SafetyMP/FidusGate/blob/8a0a26a5697c97d8e36319c5a88c30ad625744ac/apps/admin-dashboard/src/demo/release-review/DecisionReplay.tsx)

@@ -2,11 +2,13 @@
 
 healthcare-policy · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
-At 09:00 Anna withdraws permission for research. At 09:08 the gateway refuses a request from the study team. The privacy officer wants to call Anna back. What can the operator say about the eight minutes in between?
+The director promised two offices a new rule by Monday. East can update today. West’s next scheduled software change is Friday. Can the director give both offices the same rule without waiting for both software teams?
 
-Anna wants to know what happened after she changed her mind. A central update is only the start of the answer. The privacy lead needs evidence from each place that could still act on her information.
+Publish it once, then check the offices. West still has the previous version. A second attempt can close the four-day gap in this rehearsal. The value of a shared release depends on who finds and resolves a missed update. Announcing success too early leaves staff working under different rules.
 
-In the fictional shift file, the gateway returned three fields at 09:04. The later denial is accurate. Reporting only that denial would conceal the very event Anna asked about. Two offices also received copies before 09:00. Someone must ask each office what happened to its copy.
+Now take a separate call. Anna withdrew her own permission for research at 09:00. At 09:08 a request was refused. She wants to know what happened in between. Even if every office adopted the right rule, you would still need to check what each service knew about her choice and what it actually returned.
+
+In the fictional shift file, the records service returned three details at 09:04. The later denial is accurate. Reporting only that denial would conceal the very event Anna asked about. Two offices also received copies before 09:00. Someone must ask each office what happened to its copy.
 
 Timing matters. [Article 7(3) of the EU General Data Protection Regulation](https://eur-lex.europa.eu/eli/reg/2016/679/) distinguishes withdrawal from the lawfulness of earlier processing based on consent. This exercise leaves legal determinations to the responsible organization.
 
@@ -32,7 +34,7 @@ The mirror compares the named policy files with a pinned revision of Healthcare 
 
 **[Run the interactive check](https://safetymp.github.io/Healthcare-Data-Exchange/#operator)**
 
-Compare Files B and C. In File C, open **Technical** and add a consent refusal with no fields for the matching team. Change the trial to return one field. The recommendation changes from reporting a specific denial to investigating access. Reset and compare with File D’s earlier response. Assign a separate follow-up for each office. Compare the time to update one rule across two systems and across six.
+Compare **Update separately** with **Publish once**. Check both offices and retry West before announcing completion. Follow Anna’s withdrawal. In File C, open **Technical** and add a matching refusal with no details. Change the trial to return one field. A denial now warrants investigation. Reset, return to File D and assign follow-up for each earlier copy.
 
 <details>
 <summary>Would the latest refusal be enough to close the inquiry?</summary>
@@ -45,4 +47,4 @@ At 09:08 this request was refused. At 09:04 three details had already been relea
 
 A matching publication confirms a file set at a revision. Each receiver needs its own activation and request history before anyone can conclude when a change took effect.
 
-[Implementation](https://github.com/SafetyMP/healthcare-policy/blob/ea6446bde410461cf5c10737fe788d624385f6cc/scripts/check-mirror-governance.sh) · [Regression test](https://github.com/SafetyMP/healthcare-policy/blob/ea6446bde410461cf5c10737fe788d624385f6cc/scripts/test-canonical-publication.sh) · [Publication contract](https://github.com/SafetyMP/healthcare-policy/blob/ea6446bde410461cf5c10737fe788d624385f6cc/formal/Publication.lean)
+[Implementation](https://github.com/SafetyMP/healthcare-policy/blob/5054755a8aa7e29a26caad43c04518fb621cc958/scripts/check-mirror-governance.sh) · [Regression test](https://github.com/SafetyMP/healthcare-policy/blob/5054755a8aa7e29a26caad43c04518fb621cc958/scripts/test-canonical-publication.sh) · [Publication contract](https://github.com/SafetyMP/healthcare-policy/blob/5054755a8aa7e29a26caad43c04518fb621cc958/formal/Publication.lean) · [Rule rehearsal](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/ddae07db6f4de994a9bda8a4a76a8eb7d88297de/web/src/components/clinical/operator-timeline.tsx) · [Rehearsal test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/ddae07db6f4de994a9bda8a4a76a8eb7d88297de/web/tests/e2e/operator.spec.ts)

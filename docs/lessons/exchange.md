@@ -2,11 +2,13 @@
 
 Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
-Anna has agreed to three uses of her record. A European research coordinator needs a birth date to check an age requirement. A US clinician wants to check a name against a list. The exchange director has a backlog and a tempting compromise. Leave the name out of the US packet and send the two identifiers the rules allow. The clinician could compare record numbers. Would that settle the name match?
+Anna agreed to let a European study check her age. She also gave permission for two US requests. The desk usually holds the whole record until all three requests can go ahead. This time the offices have different restrictions. Should the coordinator make Anna wait for work another office cannot do?
 
-Start with the job each team has to finish. A large packet may expose unnecessary details. A smaller one may leave the recipient unable to do the work.
+The coordinator must check Anna’s age by noon. Holding every request until two US teams get their answers could leave Anna waiting another month. Separating the requests might be enough. Does the director also need to invest in a faster exchange?
 
-In the fictional disclosure queue, reviewing each request prepares three fields and supports one of three tasks. The compromise increases the total to five fields across packets. It still supports just one complete task. A dashboard rewarding fields delivered would count progress. The team with the unresolved name would still be waiting.
+Suppose the checklist takes 15 minutes and the exchange takes five. At 11:40 both work. At 11:50 only the exchange does. At 11:57 both miss. Now give the exchange an 18-minute review. At 11:45 only the checklist gets Anna to the meeting. If requests routinely arrive too late, ask the study team to change when it asks. If they arrive early, test a checklist before spending more.
+
+In the example, preparing the three details the study needs makes one task possible. The other two requests have different restrictions. Suppose the director also sends a US clinician the record number and type. That brings the total to five details. The clinician needs a name to check against a list, so the extra work gets no one further. A dashboard rewarding fields delivered would count progress. The team with the unresolved name would still be waiting.
 
 The [European Commission’s explanation of data minimisation](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en) ties the amount of information collected to its purpose. For an exchange director, that raises a practical question before anyone prepares a packet. What can its recipient actually do with it?
 
@@ -34,7 +36,7 @@ For each requester and purpose the browser compares the proposed packet with the
 
 **[Run the interactive check](https://safetymp.github.io/Healthcare-Data-Exchange/)**
 
-Prepare only the number and type for DX-105, and leave out Anna’s name. Return the request to the steward, then include the birth date and confirm age before the deadline. Withdraw research permission. In **Technical**, reverse permission in the trial. Compare three prepared details with the empty original. Reset and switch to the clinician’s request to see what including the name would do.
+At 11:50 compare **Try a checklist** with **Use the exchange**. Change the arrival to 11:40, then 11:57. Try an 18-minute review at 11:45. Return to 11:50, reset the time to five minutes and use the exchange. Prepare only the number and type, then include the birth date and confirm age. Withdraw permission. In **Technical**, reverse permission in the trial. Compare three prepared details with the empty original. Reset and test the clinician’s request with a name.
 
 <details>
 <summary>Should the director count fields shared as a measure of value?</summary>
@@ -47,4 +49,4 @@ Two identifiers support matching. The research task needs the birth date as well
 
 The browser models which fields could be prepared. Actual transmission, recipient use and the connected gateway require separate evidence.
 
-[Implementation](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/src/components/clinical/decision-room.tsx) · [Regression test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/tests/e2e/decision-room.spec.ts) · [Field preview](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/src/components/clinical/case-evidence.tsx)
+[Implementation](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/ddae07db6f4de994a9bda8a4a76a8eb7d88297de/web/src/components/clinical/decision-room.tsx) · [Regression test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/ddae07db6f4de994a9bda8a4a76a8eb7d88297de/web/tests/e2e/decision-room.spec.ts) · [Field preview](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/ddae07db6f4de994a9bda8a4a76a8eb7d88297de/web/src/components/clinical/case-evidence.tsx)
