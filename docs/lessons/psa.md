@@ -1,6 +1,6 @@
 # Two project leads, one client promise
 
-Professional Service Automation · Fictional case · [Try the decision](https://safetymp.github.io/Professional-Service-Automation/) · [All stories](README.md)
+Professional Service Automation · Fictional case · [Try the decision](https://safetymp.github.io/Professional-Service-Automation/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 At 8 a.m. Friday, the client accepts half of a $60,000 project. At 10, the client corrects that figure to 35%. Jo has a $6,000 draft based on an earlier sign-off. Sam has $4,000 against the morning version. The firm has already issued $18,000. Each lead can explain the work. Who can explain the combined bill to the client?
 
@@ -13,3 +13,17 @@ Two later changes explain the tension. A [draft leaves approved time unbilled](h
 In the [redesigned Friday close](https://github.com/SafetyMP/Professional-Service-Automation/commit/ed9365795c2d345068dd76b61aaeeb4c93c04121), keeping both requests would exceed the corrected $21,000 ceiling by $7,000. Deferring everything leaves $3,000 potentially billable. Finance can propose $1,800 for Jo and $1,200 for Sam, then send each lead the exact revision to check against scope. In an already invoiced case, Finance must distinguish a [pending credit from a posted adjustment](https://github.com/SafetyMP/Professional-Service-Automation/commit/8b8e463b0337285dd8a52483a1b197fc440f89f0).
 
 The controller can test this approach on prior corrections. Give two reviewers the same records, one using the usual process and one the shared register. Compare excess requests missed, valid work deferred and time to agree on replacements. If fewer errors come only through blanket deferral, the proposal has failed. The synthetic worksheet changes no invoices. Its split proves arithmetic fit and leaves commercial judgment with the owners.
+
+## Technical breakdown
+
+The register stores money in integer cents. For WD-14, approval A3 covers 35% of $60,000. Subtracting the $18,000 already invoiced leaves $3,000 for the two replacement drafts. The planner checks the revision and both draft IDs, then calculates each owner’s deferral without altering the original reservations.
+
+**Reproduce the decision**
+
+Split the $3,000. Raise Jo’s share by $100 and lower Sam’s by $100. Open RD-07, post the example $600 credit and return to the plan. RD-07 still has $1,000 in excess. The $1,900 and $1,100 proposal for WD-14 still fits.
+
+**What this check establishes**
+
+The calculation verifies headroom. Finance and both owners must confirm which work the agreement covers. No invoice is posted.
+
+[Implementation](https://github.com/SafetyMP/Professional-Service-Automation/blob/d19fd9307519b24beb96239f1b45a94192efcf15/lib/billing/review-register.ts) · [Regression test](https://github.com/SafetyMP/Professional-Service-Automation/blob/d19fd9307519b24beb96239f1b45a94192efcf15/tests/rebill-plan.test.ts) · [Example register](https://github.com/SafetyMP/Professional-Service-Automation/blob/d19fd9307519b24beb96239f1b45a94192efcf15/src/app/case/queue/register.json)

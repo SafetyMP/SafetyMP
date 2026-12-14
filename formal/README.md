@@ -14,6 +14,8 @@ The check parses the inline links in each level-two case section. Each active ca
 
 The story index and guide must each link every case story once. Each story must point to the same case as the guide and cite a revision of its own project. The check verifies the link patterns. Confirm the underlying evidence by reading the referenced revision.
 
+Every story includes a technical breakdown with reproduction steps, scope and distinct implementation and test links pinned to the same project revision. The index and guide both point directly to it. The check verifies the structure of these links. Fetch the referenced files separately to confirm that they exist and explain the decision.
+
 The profile check also looks for the November 30 positioning, opening purpose and four principles before the directory. It guards against an example accidentally replacing the introduction. For an intentional change to the author’s positioning, update the corresponding phrases in `hasPositioning` alongside the profile. This text check cannot assess the quality of the narrative.
 
 The profile must list each distinct case URL exactly once, including the operator exercise on the shared healthcare site. The release link must point to the repository that owns the case. Regression examples reject duplicate URLs and a missing second exercise. The checker validates link targets as text. Live availability, rendered behavior, business outcomes and proofs within the linked projects require their own evidence.

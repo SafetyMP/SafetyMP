@@ -1,6 +1,6 @@
 # What happens to yesterday’s assurance?
 
-SOC-2 · Fictional case · [Try the decision](https://safetymp.github.io/SOC-2/) · [All stories](README.md)
+SOC-2 · Fictional case · [Try the decision](https://safetymp.github.io/SOC-2/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 On Friday, Eastbank Food Co-op will decide whether to expand its routing software to two more depots. Alex wants to know whether two people approved the route file listed in the delivery record. Priya, the supplier’s compliance lead, has two accounts of the same delivery. Yesterday’s report names Route 2. Today’s report names Route 3. Each shows two approvals and a matching file. A driver following the wrong instructions could end up at the wrong store.
 
@@ -19,3 +19,17 @@ If the two reports agree, Priya can confirm approval of the listed file. Only Ea
 The opportunity is to make a customer commitment reviewable when its supporting facts change. Test that proposition by giving reviewers identical conflicting evidence with different correspondence histories. All should reopen the claim. Only the sent case warrants a correction to the original recipient. Count missed corrections and needless retractions separately.
 
 The exercise sends nothing. Operators must authenticate source records. It supplies neither an audit opinion nor proof of customer receipt.
+
+## Technical breakdown
+
+Each report connects the reviewed revision, the built file and the deployment record. The comparator checks whether the reports agree about the same delivery, then uses the earlier reply status to choose a correction, a hold or a follow-up. The customer draft omits the internal evidence.
+
+**Reproduce the decision**
+
+With a sent reply, change today’s record to match the original. The result supports two approvals for the listed file. Switch to a revised account to trigger a correction. Leave yesterday’s message unsent and the same discrepancy holds the draft.
+
+**What this check establishes**
+
+The comparison cannot establish which file reached a driver’s device or give an audit opinion.
+
+[Implementation](https://github.com/SafetyMP/SOC-2/blob/4026f853893852e4880192fe79a212a406efe4a2/demo/reply.mjs) · [Regression test](https://github.com/SafetyMP/SOC-2/blob/4026f853893852e4880192fe79a212a406efe4a2/demo/reply.test.mjs) · [Release comparison](https://github.com/SafetyMP/SOC-2/blob/4026f853893852e4880192fe79a212a406efe4a2/demo/release.mjs)

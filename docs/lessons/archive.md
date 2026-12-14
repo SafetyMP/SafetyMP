@@ -1,6 +1,6 @@
 # Which package should reach the approver?
 
-Corporate/Site Harness · Fictional case · [Try the archived exercise](../demo-field-guide.md#reviewing-a-changed-release-artifact) · [All stories](README.md)
+Corporate/Site Harness · Fictional case · [Try the archived exercise](../demo-field-guide.md#reviewing-a-changed-release-artifact) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 Ten minutes remain in a customer’s deployment window. Two packages have the same name. One has changed since testing. If the release manager forwards both, the customer could get an untested change. If the team repeats every check on both, it could lose the window. Which package merits the approver’s time?
 
@@ -13,3 +13,17 @@ The most revealing turn came three days later. The [record of a failed assumptio
 The written exercise puts that tradeoff in a manager’s hands. Package A needs fresh evidence. For B, the reviewer must confirm the full file fingerprint, the intended version and the remaining checks before seeking approval. A matching fingerprint cannot rescue an irrelevant test.
 
 Keep this [archived reference](https://github.com/SafetyMP/corporate-site-harness/commit/bb6a1ae9389c5bfc7ef1e271739e1f73c11e41fb) for design review. Replay changed, identical and incorrectly tested packages against current practice. Count unsupported approvals, unnecessary repeats and reviewer minutes. If existing controls catch the same mistakes with less work, keep them. The exercise establishes no deployment authority or measured savings.
+
+## Technical breakdown
+
+The archived handoff records which checks apply and references the evidence used in review. A digest is a fingerprint of the file contents. Comparing it with the reviewed version can expose a changed package even if the filename stayed the same. The written exercise uses shortened fingerprints.
+
+**Reproduce the decision**
+
+Compare package A and B with the test record. A needs a fresh check. B has the same displayed fingerprint, so verify the complete digest and the remaining handoff conditions. The tests also cover stale evidence references.
+
+**What this check establishes**
+
+The archived design is available for study. A matching digest cannot establish that the right test ran or replace human authorization.
+
+[Implementation](https://github.com/SafetyMP/corporate-site-harness/blob/bb6a1ae9389c5bfc7ef1e271739e1f73c11e41fb/src/corp_harness/site_gate_oracles.py) · [Regression test](https://github.com/SafetyMP/corporate-site-harness/blob/bb6a1ae9389c5bfc7ef1e271739e1f73c11e41fb/tests/test_site_gate_oracles.py) · [Archived design](https://github.com/SafetyMP/corporate-site-harness/blob/bb6a1ae9389c5bfc7ef1e271739e1f73c11e41fb/docs/HOW_IT_WORKS.md)

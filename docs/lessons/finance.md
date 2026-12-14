@@ -1,6 +1,6 @@
 # What the CFO knew at 10:00
 
-Financial Digital Twin · Fictional case · [Try the decision](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [All stories](README.md)
+Financial Digital Twin · Fictional case · [Try the decision](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 At 10:00, Northstar Bank’s CFO sees an €8 million gap. The bank expects €100 million in net outflows over 30 days of stress and has €92 million available. At 10:05 Treasury cuts the estimate to €92 million. Two minutes later another file says €110 million.
 
@@ -21,3 +21,17 @@ A useful twin lets a second reviewer reconstruct what the first reviewer could r
 The Basel Committee emphasizes [reconciling risk reports with source data](https://www.bis.org/publications/201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting.pdf#page=18) and treats [intraday liquidity separately](https://www.bis.org/publications/201304-standards-monitoring-tools-intraday-liquidity-management.pdf#page=7). This simplified exercise establishes neither regulatory compliance nor the ability to settle a payment today.
 
 Give two teams equivalent cases in alternating order. Compare their usual spreadsheet with the exported review. Count unsupported figures, valid updates unnecessarily withheld and minutes to recover the original brief. A tool that merely makes reviewers withhold every number fails that test.
+
+## Technical breakdown
+
+The model keeps the meeting snapshot and a separate list of corrections. Each correction identifies the forecast it replaces through its supersedes field. Two competing replacements leave the current figure unresolved. A single supported sequence allows the reviewer to compute the positive difference between projected outflows and available funds.
+
+**Reproduce the decision**
+
+Choose €18m when both files replace the original. The reviewer withholds the new figure. Change only the second file’s reference. The same €110m due against €92m now supports €18m, with the €8m meeting gap preserved.
+
+**What this check establishes**
+
+This illustrates revision history for a synthetic stress forecast. The calculation cannot establish present settlement capacity or authorize a borrowing decision.
+
+[Implementation](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/13173d6ec85a21366746bd68b41e561907c3d1b1/apps/governance-console/src/lib/funding-brief.ts) · [Regression test](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/13173d6ec85a21366746bd68b41e561907c3d1b1/apps/governance-console/src/lib/funding-brief.test.ts) · [Review logic](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/13173d6ec85a21366746bd68b41e561907c3d1b1/apps/governance-console/src/lib/treasury-review.ts)

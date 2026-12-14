@@ -1,6 +1,6 @@
 # The second between permission and purchase
 
-Agentic Process Safety · Fictional case · [Try the decision](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [All stories](README.md)
+Agentic Process Safety · Fictional case · [Try the decision](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 Assembly needs 24 bearings by Thursday morning. Finance approved quote A. At second 58 the purchasing agent sees that quote. At second 59 the supplier’s terms have changed. Approval still has a second to run. A purchasing director deciding how much authority to delegate has two ways to disappoint the plant. Release the revised terms without agreement, or send every routine order back to an already busy buyer.
 
@@ -13,3 +13,17 @@ A [timing experiment](https://github.com/SafetyMP/Agentic-Process-Safety/commit/
 The [redesigned purchasing desk](https://github.com/SafetyMP/Agentic-Process-Safety/commit/91927e50a1d09bfdb1b97e7f5647e4745fefdc40) compares three rules on eleven constructed orders. Checking only at entry would let three invalid cases and two unresolved ones proceed. Stopping everything delays both valid orders. Checking again at release keeps both moving and separates the cases needing investigation.
 
 Before expanding authority, have purchasing define the expected action on each case and engineering [compare both versions order by order](https://github.com/SafetyMP/Agentic-Process-Safety/commit/b70a57c4459a45217ea7d48c29748726cf2f5435). Reject a change that catches expiry but newly misses a revised quote, even if the total errors are unchanged. The examples measure behavior on chosen cases. They establish neither real supplier commitments nor production failure rates.
+
+## Technical breakdown
+
+The simulator evaluates the same eleven orders twice. It pairs each decision at entry with the selected rule’s decision on the same order ID. The release check compares the approved terms, the terms at dispatch, the expiry time and any earlier supplier action. An uncertain prior action calls for reconciliation before retrying.
+
+**Reproduce the decision**
+
+Select **Recheck before sending** and inspect order 05. The quote changes while approval is still current. The rule holds that order. Inspect order 09 to see why an already recorded purchase must stay out of the retry queue.
+
+**What this check establishes**
+
+The score compares modeled decisions with expected answers. The separate timing experiment records a mock supplier action. Neither establishes how a live supplier would respond.
+
+[Implementation](https://github.com/SafetyMP/Agentic-Process-Safety/blob/e16c10ae3b297ef127f78bce4f7273c6ce2de71f/apps/aps-demo/src/domain/orderDesk.ts) · [Regression test](https://github.com/SafetyMP/Agentic-Process-Safety/blob/e16c10ae3b297ef127f78bce4f7273c6ce2de71f/apps/aps-demo/src/domain/orderDesk.test.ts) · [Dispatch rules](https://github.com/SafetyMP/Agentic-Process-Safety/blob/e16c10ae3b297ef127f78bce4f7273c6ce2de71f/apps/aps-demo/src/domain/dispatchBoundary.ts)

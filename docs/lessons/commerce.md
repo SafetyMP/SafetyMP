@@ -1,6 +1,6 @@
 # The price of an early promise
 
-Commerce Reliability Kit · Fictional case · [Try the decision](https://safetymp.github.io/commerce-reliability-kit/) · [All stories](README.md)
+Commerce Reliability Kit · Fictional case · [Try the decision](https://safetymp.github.io/commerce-reliability-kit/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 Mina needs five lamps for tonight’s café opening. At 10:08, the packing team corrects the carton count from five to three. The old count reaches the shop last. If Mina trusts the email waiting in North Quay Lighting’s outbox, she may lose her chance to collect the other two lamps. The shop manager has four drafts to review. Should everyone wait while the team sorts out Mina’s order?
 
@@ -19,3 +19,17 @@ In the [redesigned outbox](https://github.com/SafetyMP/commerce-reliability-kit/
 The opportunity is to keep routine promises moving while routing each exception to someone who can resolve it. Ask operations to replay a week of historical drafts, verify the handoffs independently and compare incorrect notices, avoidable delays and staff minutes. Reverse the arrival order for Mina. If her balance changes, the rule fails its first test.
 
 The exercise sends nothing. A shop’s handoff record cannot establish delivery or demonstrate savings.
+
+## Technical breakdown
+
+The notice check looks for one fulfillment result matching the source and order. It uses the remaining quantity on each order line. A surplus on one line cannot cancel a shortage on another. Incomplete evidence leaves the balance unknown. The outbox applies the selected policy to each order independently.
+
+**Reproduce the decision**
+
+Check each order and open Mina’s packing record. Reverse the two messages. The arrival order changes, but the corrected count stays at three and two lamps remain open. Oak House can still receive its own notice.
+
+**What this check establishes**
+
+The rule evaluates a captured carrier handoff. It cannot authenticate the original scan or establish delivery to the café.
+
+[Implementation](https://github.com/SafetyMP/commerce-reliability-kit/blob/167a62831f9f696352be308c50364da77ce5435b/packages/core/notice.ts) · [Regression test](https://github.com/SafetyMP/commerce-reliability-kit/blob/167a62831f9f696352be308c50364da77ce5435b/apps/demo/tests/outbox.test.ts) · [Outbox model](https://github.com/SafetyMP/commerce-reliability-kit/blob/167a62831f9f696352be308c50364da77ce5435b/apps/demo/src/outbox.ts)

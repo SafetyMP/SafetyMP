@@ -46,6 +46,23 @@ def writtenGuide (repo url : String) : Bool :=
 #guard !writtenGuide "A" "https://safetymp.github.io/A/?order=RD-07"
 #guard !writtenGuide "A" "https://github.com/SafetyMP/B/blob/main/docs/README.md"
 
+/-- Each case exposes its own technical explanation, source and counterexample. -/
+def technicalSection (body repo : String) : Bool := Id.run do
+  let [_, detail] := body.splitOn "\n## Technical breakdown\n"
+    | return false
+  let [source] := labeledTargets detail "Implementation" | return false
+  let [test] := labeledTargets detail "Regression test" | return false
+  let root := "https://github.com/SafetyMP/" ++ repo ++ "/blob/"
+  let rev := ((source.drop root.length).toString.splitOn "/").head!
+  return labeledTargets body "Technical breakdown" == ["#technical-breakdown"] &&
+    detail.contains "**Reproduce the decision**" &&
+    detail.contains "**What this check establishes**" &&
+    rev.length == 40 && rev.toList.all (fun c => c.isDigit || ('a' ≤ c && c ≤ 'f')) &&
+    source.startsWith (root ++ rev ++ "/") && test.startsWith (root ++ rev ++ "/") &&
+    source != test
+
+#guard !technicalSection "A business story without implementation evidence" "A"
+
 def checkCase (inventory : List Entry) (caseText : String) : IO String := do
   let title := (caseText.splitOn "\n").head!
   let [repo] := ((targets caseText).filterMap sourceRepo).eraseDups
@@ -68,10 +85,13 @@ def checkCase (inventory : List Entry) (caseText : String) : IO String := do
     let preview := "demo-previews/" ++ repo ++ ".jpg"
     require ((targets caseText).contains preview && (← System.FilePath.pathExists ("docs" / (preview : System.FilePath))))
       (title ++ " needs a checked-in preview at " ++ preview)
-  let [story] := (targets caseText).filter (·.startsWith "lessons/")
+  let [story] := (targets caseText).filter (fun u => u.startsWith "lessons/" && u.endsWith ".md")
     | throw (IO.userError (title ++ " needs one business story"))
   require (story.endsWith ".md" && !story.contains "..") ("Invalid story path " ++ story)
   let body ← IO.FS.readFile ("docs" / (story : System.FilePath))
+  require (labeledTargets caseText "Technical breakdown" == [story ++ "#technical-breakdown"])
+    (title ++ " must link to its own technical breakdown")
+  require (technicalSection body repo) (title ++ " needs a technical section and distinct source and test links at the same revision")
   let expectedLink := if entry.archived then "../demo-field-guide.md#reviewing-a-changed-release-artifact"
     else demos.head!
   require ((targets body).filter (fun u => u.startsWith "https://safetymp.github.io/" ||
@@ -116,12 +136,15 @@ def main (args : List String) : IO Unit := do
   require (names.contains "SafetyMP" && names.Nodup) "Inventory needs the profile and unique repository names"
   let guide ← IO.FS.readFile "docs/demo-field-guide.md"
   let cases ← ((guide.splitOn "\n## ").drop 1).mapM (checkCase inventory)
-  let stories := (targets guide).filter (fun u => u.startsWith "lessons/" && u != "lessons/README.md")
+  let stories := (targets guide).filter (fun u => u.startsWith "lessons/" && u.endsWith ".md" && u != "lessons/README.md")
   let index ← IO.FS.readFile "docs/lessons/README.md"
   let entries := String.intercalate "\n" ((index.splitOn "\n").filter (·.startsWith "- ["))
   let chapters := ((targets entries).filter (fun u => u.endsWith ".md" && !u.contains "/")).map ("lessons/" ++ ·)
   require (exactRoutes chapters stories && stories.length == cases.length)
     "Each case needs a distinct story with one entry in the story index"
+  let details := (labeledTargets index "Technical breakdown").map ("lessons/" ++ ·)
+  require (exactRoutes details (stories.map (· ++ "#technical-breakdown")))
+    "The index must link to every technical section"
   let expected := names.filter (· != "SafetyMP")
   let missing := expected.filter (!cases.contains ·)
   let repeated := cases.filter fun r => cases.count r > 1

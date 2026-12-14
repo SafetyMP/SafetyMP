@@ -1,6 +1,6 @@
 # Would two more identifiers help anyone finish the work?
 
-Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [All stories](README.md)
+Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 Anna has agreed to three uses of her record. A European research coordinator needs a birth date to check an age requirement. A US clinician wants to check a name against a list. The exchange director has a backlog and a tempting compromise. Leave the name out of the US packet and send the two identifiers the rules allow. The clinician could compare record numbers. Would that settle the name match?
 
@@ -23,3 +23,17 @@ The exercise itself exposed a failure in the handoff. In one browser tab, a revi
 Have the requester specify the task, the steward justify each field and the receiving team confirm whether it could finish. Compare this process with a checklist on identical unseen fictional requests. Fund a pilot only if it reduces unnecessary fields or avoidable holds without reducing task completion or increasing review time.
 
 The simulation counts field coverage. It cannot observe completed work, establish legal authority or transmit a patient record.
+
+## Technical breakdown
+
+For each requester and purpose the browser compares the proposed packet with the fields permitted by the synthetic decision. It scores a task only when the required fields are covered. The preview is derived from the active decision and selected fields, and resets when the request context changes.
+
+**Reproduce the decision**
+
+Compare checking each request with leaving out the name. Three fields become five while complete tasks stay at one. In the technical view, stage the research preview, then switch to a denied treatment request in the same tab. The earlier birth date must disappear.
+
+**What this check establishes**
+
+The browser models which fields could be prepared. Actual transmission, recipient use and the connected gateway require separate evidence.
+
+[Implementation](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/95d1dac12c234d78c33f78c7fd7c597da4a041b5/web/src/components/clinical/decision-room.tsx) · [Regression test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/95d1dac12c234d78c33f78c7fd7c597da4a041b5/web/tests/e2e/decision-room.spec.ts) · [Field preview](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/95d1dac12c234d78c33f78c7fd7c597da4a041b5/web/src/components/clinical/case-evidence.tsx)

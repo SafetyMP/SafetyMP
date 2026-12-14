@@ -1,6 +1,6 @@
 # The $49 decision that could interrupt every payment
 
-CorpOS · Fictional case · [Try the decision](https://safetymp.github.io/CorpOS/) · [All stories](README.md)
+CorpOS · Fictional case · [Try the decision](https://safetymp.github.io/CorpOS/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 Ada calls again. Her $49 credit still hasn’t appeared. The company’s own ledger says the refund is settled. Finance asks Operations to investigate, and someone proposes restarting the billing service. That would put every customer’s payments in play. Alice voted yes before leaving for the day. Dana took her place. Now Bob votes yes. As operations director, do you let the restart proceed?
 
@@ -19,3 +19,17 @@ That changes the handoff. Support owes Ada a follow-up. Finance traces the origi
 Across [288 deliberately constructed histories](https://github.com/SafetyMP/CorpOS/commit/6ceb577180768e84f11b2bfe33db59d9bf7127ba), the original staff list approves 120 requests prematurely. Stops prevent 60 from running. Pausing everything delays 36 runs that could proceed. These counts reflect the chosen policy and test mix. They estimate neither outage frequency nor losses.
 
 Ask Engineering to replay the same cases through your approval service. Then compare both rules on past shift changes against independent decisions by duty leads. If rechecking owners fails to reduce unauthorized restarts or adds unacceptable delay to valid recovery, reconsider the rule before deployment.
+
+## Technical breakdown
+
+The model applies the original roster, a blanket pause and the current roster to the same 288 combinations of votes, staffing changes and manager stops. It counts premature approvals separately from restarts that proceed. A manager’s stop can intervene between those events.
+
+**Reproduce the decision**
+
+On the original list, 120 requests receive early approval. A stop blocks 60 of them. Open B018 to inspect a request with sufficient votes and a stop. The expected result is approval with execution blocked.
+
+**What this check establishes**
+
+These are comparisons against a defined policy. Independent execution records are necessary to establish whether a real service honored a stop.
+
+[Implementation](https://github.com/SafetyMP/CorpOS/blob/f9102ec69975194ea7df86e391e8923080120c29/packages/core/src/rollout.ts) · [Regression test](https://github.com/SafetyMP/CorpOS/blob/f9102ec69975194ea7df86e391e8923080120c29/test/rollout.test.ts) · [Approval replay](https://github.com/SafetyMP/CorpOS/blob/f9102ec69975194ea7df86e391e8923080120c29/packages/core/src/approval-replay.ts)

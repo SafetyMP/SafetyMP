@@ -36,27 +36,27 @@ These are interpretations of project history. The linked revisions document desi
 
 ### Where can a team stop repeating work?
 
-- [The repair is finished. What should the next shift check?](ehs.md) · Autonomous EHS
-- [Three messages and one call the next shift can skip](asclepius.md) · Asclepius
-- [The price of an early promise](commerce.md) · Commerce Reliability Kit
+- [The repair is finished. What should the next shift check?](ehs.md) · Autonomous EHS · [Technical breakdown](ehs.md#technical-breakdown)
+- [Three messages and one call the next shift can skip](asclepius.md) · Asclepius · [Technical breakdown](asclepius.md#technical-breakdown)
+- [The price of an early promise](commerce.md) · Commerce Reliability Kit · [Technical breakdown](commerce.md#technical-breakdown)
 
 ### How much authority should move with a job?
 
-- [The second between permission and purchase](aps.md) · Agentic Process Safety
-- [The $49 decision that could interrupt every payment](corp.md) · CorpOS
-- [Two crews, one job and a disputed release](fidus.md) · FidusGate
-- [Which package should reach the approver?](archive.md) · Corporate/Site Harness, archived
+- [The second between permission and purchase](aps.md) · Agentic Process Safety · [Technical breakdown](aps.md#technical-breakdown)
+- [The $49 decision that could interrupt every payment](corp.md) · CorpOS · [Technical breakdown](corp.md#technical-breakdown)
+- [Two crews, one job and a disputed release](fidus.md) · FidusGate · [Technical breakdown](fidus.md#technical-breakdown)
+- [Which package should reach the approver?](archive.md) · Corporate/Site Harness, archived · [Technical breakdown](archive.md#technical-breakdown)
 
 ### What can people count on today?
 
-- [Before Alex books the flight](hr.md) · HR ERP
-- [Two project leads, one client promise](psa.md) · Professional Service Automation
-- [What the CFO knew at 10:00](finance.md) · Financial Digital Twin
+- [Before Alex books the flight](hr.md) · HR ERP · [Technical breakdown](hr.md#technical-breakdown)
+- [Two project leads, one client promise](psa.md) · Professional Service Automation · [Technical breakdown](psa.md#technical-breakdown)
+- [What the CFO knew at 10:00](finance.md) · Financial Digital Twin · [Technical breakdown](finance.md#technical-breakdown)
 
 ### What does the other party actually receive?
 
-- [Would two more identifiers help anyone finish the work?](exchange.md) · Healthcare Data Exchange
-- [Eight minutes after withdrawal](policy.md) · healthcare-policy
-- [What happens to yesterday’s assurance?](soc.md) · SOC-2
+- [Would two more identifiers help anyone finish the work?](exchange.md) · Healthcare Data Exchange · [Technical breakdown](exchange.md#technical-breakdown)
+- [Eight minutes after withdrawal](policy.md) · healthcare-policy · [Technical breakdown](policy.md#technical-breakdown)
+- [What happens to yesterday’s assurance?](soc.md) · SOC-2 · [Technical breakdown](soc.md#technical-breakdown)
 
 [Business case guide](../demo-field-guide.md) · [Portfolio](../../README.md)

@@ -1,6 +1,6 @@
 # Eight minutes after withdrawal
 
-healthcare-policy · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · [All stories](README.md)
+healthcare-policy · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/#operator) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 At 09:00 Anna withdraws permission for research. At 09:08 the gateway refuses a request from the study team. The privacy officer wants to call Anna back. What can the operator say about the eight minutes in between?
 
@@ -21,3 +21,17 @@ The history illustrates the distinction. [The exchange changed how it checks con
 Independent publication could reduce coordinated releases while keeping ownership clear. Let the release engineer verify the rule, the gateway operator reconstruct the interval and the privacy officer assign follow-up with recipients.
 
 Compare independent publication with a joint release on matched test gateways. Count staff hours, unverified receivers and inquiries closed despite an earlier return. Keep the separate release process only if it saves effort without worsening either evidence gap. The mirror alone cannot measure propagation time or confirm deletion.
+
+## Technical breakdown
+
+The mirror compares the named policy files with a pinned revision of Healthcare Data Exchange. The verification script passes the observed publication to a Lean checker. File membership matters. Adding an empty file can leave a hash over concatenated bytes unchanged while changing the published set.
+
+**Reproduce the decision**
+
+The regression test adds an empty file in an isolated copy. The comparison must reject it. Separately, reveal the 09:04 response in the operator case and compare it with the 09:08 refusal.
+
+**What this check establishes**
+
+A matching publication confirms a file set at a revision. Each receiver needs its own activation and request history before anyone can conclude when a change took effect.
+
+[Implementation](https://github.com/SafetyMP/healthcare-policy/blob/58c8194aea7f34bde5090bb057c1ab83807dc9cc/scripts/check-mirror-governance.sh) · [Regression test](https://github.com/SafetyMP/healthcare-policy/blob/58c8194aea7f34bde5090bb057c1ab83807dc9cc/scripts/test-canonical-publication.sh) · [Publication contract](https://github.com/SafetyMP/healthcare-policy/blob/58c8194aea7f34bde5090bb057c1ab83807dc9cc/formal/Publication.lean)

@@ -1,6 +1,6 @@
 # Three messages and one call the next shift can skip
 
-Asclepius · Fictional case · [Try the decision](https://safetymp.github.io/Asclepius/) · [All stories](README.md)
+Asclepius · Fictional case · [Try the decision](https://safetymp.github.io/Asclepius/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
 
 At 10:16, Cedar tells Willow Teaching Clinic that Maya’s appointment is scheduled. At 10:24 a signed report arrives, with the right name and the wrong referral. At 15:40 a second signed letter cites the current request. Maya never attended.
 
@@ -19,3 +19,17 @@ December added [seven separate practice cases](https://github.com/SafetyMP/Ascle
 Teams should be able to explain why they trust a record. The training lead can put that idea to work by asking new coordinators which request a letter resolves and who acts next.
 
 Compare equal training time with the simulator and a paper guide. Later, score fresh fictional cases without telling reviewers which method each learner used. Count each error separately and track mentor minutes. Retain the guide if practice fails to reduce errors without shifting mistakes or adding mentor time. The public examples provide no evidence of training effectiveness.
+
+## Technical breakdown
+
+The shift combines the document type, the full referral reference and the coordinator’s choice. A decision table generated from a Lean model separates a scheduling message, a report about another referral and a qualifying report for the current request. It distinguishes recording a receipt from clinical follow-up.
+
+**Reproduce the decision**
+
+Keep the first two messages open. File the third letter. The coaching note should show no unsupported receipts and no missed reports. File the second letter on a replay to see the cost of matching the name alone.
+
+**What this check establishes**
+
+This is an educational rule for the supplied documents. It cannot determine clinical adequacy, completed care or real delivery.
+
+[Implementation](https://github.com/SafetyMP/Asclepius/blob/8203df7e4632abf4f51d5c17e12077a4eefa848d/web/src/app/referral-review/shift.tsx) · [Regression test](https://github.com/SafetyMP/Asclepius/blob/8203df7e4632abf4f51d5c17e12077a4eefa848d/web/tests/e2e/shift-practice.spec.ts) · [Filing rule in Lean](https://github.com/SafetyMP/Asclepius/blob/8203df7e4632abf4f51d5c17e12077a4eefa848d/web/formal/Filing.lean)
