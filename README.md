@@ -14,6 +14,8 @@ A maintenance team finishes a repair. The next shift still needs to find out whe
 
 That difference between finishing a task and achieving an outcome runs through these projects. In purchasing, it shows up in the seconds between approval and a supplier commitment. In a clinic, it can mean a scheduled visit disappears from the follow-up list before the report arrives.
 
+[**Take a seat at the investment meeting**](docs/lessons/README.md#would-you-fund-the-next-month) · Purchasing, Finance and the plant manager each want one month of analyst time. Which proposal survives a comparison with a simpler change to the existing process?
+
 [Read the story behind the projects](docs/lessons/README.md)
 
 [Take over the next shift](https://safetymp.github.io/Autonomous-EHS-Management/) · [Decide what an AI buyer can commit to](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Find the missing referral report](https://safetymp.github.io/Asclepius/)
@@ -27,7 +29,7 @@ That difference between finishing a task and achieving an outcome runs through t
 
 ## Explore the portfolio
 
-The cases use fictional records. Try changing one decision and follow the consequences for the next person. The [business case guide](docs/demo-field-guide.md) includes project sources, technical explanations, release notes and measures for a pilot.
+The cases use fictional records. Make the call, then try the next person’s job. In each demo, open the technical section to change one piece of evidence and see how the result changes in the browser. The [business case guide](docs/demo-field-guide.md) includes project sources, technical explanations, release notes and measures for a pilot.
 
 ### What is the business promising?
 

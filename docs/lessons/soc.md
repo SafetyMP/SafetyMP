@@ -1,8 +1,10 @@
 # What happens to yesterday’s assurance?
 
-SOC-2 · Fictional case · [Try the decision](https://safetymp.github.io/SOC-2/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+SOC-2 · Fictional case · [Try the decision](https://safetymp.github.io/SOC-2/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 On Friday, Eastbank Food Co-op will decide whether to expand its routing software to two more depots. Alex wants to know whether two people approved the route file listed in the delivery record. Priya, the supplier’s compliance lead, has two accounts of the same delivery. Yesterday’s report names Route 2. Today’s report names Route 3. Each shows two approvals and a matching file. A driver following the wrong instructions could end up at the wrong store.
+
+A saved answer is useful until the evidence changes. Priya must decide what to correct. Eastbank must decide whether its own drivers and depots are ready for the change.
 
 ## How a readiness score became a customer question
 
@@ -26,10 +28,19 @@ Each report connects the reviewed revision, the built file and the deployment re
 
 **Reproduce the decision**
 
-With a sent reply, change today’s record to match the original. The result supports two approvals for the listed file. Switch to a revised account to trigger a correction. Leave yesterday’s message unsent and the same discrepancy holds the draft.
+**[Run the interactive check](https://safetymp.github.io/SOC-2/)**
+
+Compare matching records. Open **Technical** inside the attachment, repeat the same reviewer and then restore two independent approvals. Remove the link to the build or change only the listed route. Return to Priya’s reply. Match Route 2, try a parallel trial at North and then propose switching both depots. Change the device report after both depots have tested the route.
+
+<details>
+<summary>If both approvals match the listed file, can Eastbank expand straight away?</summary>
+
+The approval record says which file was reviewed. Eastbank must independently check what reached its devices and how the depots performed. Priya can support the narrower statement without deciding for Eastbank.
+
+</details>
 
 **What this check establishes**
 
 The comparison cannot establish which file reached a driver’s device or give an audit opinion.
 
-[Implementation](https://github.com/SafetyMP/SOC-2/blob/4026f853893852e4880192fe79a212a406efe4a2/demo/reply.mjs) · [Regression test](https://github.com/SafetyMP/SOC-2/blob/4026f853893852e4880192fe79a212a406efe4a2/demo/reply.test.mjs) · [Release comparison](https://github.com/SafetyMP/SOC-2/blob/4026f853893852e4880192fe79a212a406efe4a2/demo/release.mjs)
+[Implementation](https://github.com/SafetyMP/SOC-2/blob/3709ca8a3e6613b04a5e50e229222d4b41deae99/demo/reply.mjs) · [Regression test](https://github.com/SafetyMP/SOC-2/blob/3709ca8a3e6613b04a5e50e229222d4b41deae99/demo/reply.test.mjs) · [Release comparison](https://github.com/SafetyMP/SOC-2/blob/3709ca8a3e6613b04a5e50e229222d4b41deae99/demo/release.mjs)

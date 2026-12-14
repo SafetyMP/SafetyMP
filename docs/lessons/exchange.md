@@ -1,8 +1,10 @@
 # Would two more identifiers help anyone finish the work?
 
-Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Anna has agreed to three uses of her record. A European research coordinator needs a birth date to check an age requirement. A US clinician wants to check a name against a list. The exchange director has a backlog and a tempting compromise. Leave the name out of the US packet and send the two identifiers the rules allow. The clinician could compare record numbers. Would that settle the name match?
+
+Start with the job each team has to finish. A large packet may expose unnecessary details. A smaller one may leave the recipient unable to do the work.
 
 In the fictional disclosure queue, reviewing each request prepares three fields and supports one of three tasks. The compromise increases the total to five fields across packets. It still supports just one complete task. A dashboard rewarding fields delivered would count progress. The team with the unresolved name would still be waiting.
 
@@ -30,10 +32,19 @@ For each requester and purpose the browser compares the proposed packet with the
 
 **Reproduce the decision**
 
-Compare checking each request with leaving out the name. Three fields become five while complete tasks stay at one. In the technical view, stage the research preview, then switch to a denied treatment request in the same tab. The earlier birth date must disappear.
+**[Run the interactive check](https://safetymp.github.io/Healthcare-Data-Exchange/)**
+
+Prepare only the number and type for DX-105, and leave out Anna’s name. Return the request to the steward, then include the birth date and confirm age before the deadline. Withdraw research permission. In **Technical**, reverse permission in the trial. Compare three prepared details with the empty original. Reset and switch to the clinician’s request to see what including the name would do.
+
+<details>
+<summary>Should the director count fields shared as a measure of value?</summary>
+
+Two identifiers support matching. The research task needs the birth date as well. Count the tasks that can be completed within permission, the requests still waiting and any disclosures outside the agreement.
+
+</details>
 
 **What this check establishes**
 
 The browser models which fields could be prepared. Actual transmission, recipient use and the connected gateway require separate evidence.
 
-[Implementation](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/95d1dac12c234d78c33f78c7fd7c597da4a041b5/web/src/components/clinical/decision-room.tsx) · [Regression test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/95d1dac12c234d78c33f78c7fd7c597da4a041b5/web/tests/e2e/decision-room.spec.ts) · [Field preview](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/95d1dac12c234d78c33f78c7fd7c597da4a041b5/web/src/components/clinical/case-evidence.tsx)
+[Implementation](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/src/components/clinical/decision-room.tsx) · [Regression test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/tests/e2e/decision-room.spec.ts) · [Field preview](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/src/components/clinical/case-evidence.tsx)

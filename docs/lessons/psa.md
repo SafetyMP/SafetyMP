@@ -1,8 +1,10 @@
 # Two project leads, one client promise
 
-Professional Service Automation · Fictional case · [Try the decision](https://safetymp.github.io/Professional-Service-Automation/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+Professional Service Automation · Fictional case · [Try the decision](https://safetymp.github.io/Professional-Service-Automation/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 At 8 a.m. Friday, the client accepts half of a $60,000 project. At 10, the client corrects that figure to 35%. Jo has a $6,000 draft based on an earlier sign-off. Sam has $4,000 against the morning version. The firm has already issued $18,000. Each lead can explain the work. Who can explain the combined bill to the client?
+
+Separate reviews can make both drafts look reasonable. A shared review lets the leads find the conflict while they can still change the bill. The controller needs to know how much accepted work would be delayed by holding everything.
 
 The [original product scope](https://github.com/SafetyMP/Professional-Service-Automation/commit/276e44314a43a1fd27b691f161da22ff365731f9) covered everything from resource allocation to time approval. [Contract billing](https://github.com/SafetyMP/Professional-Service-Automation/commit/94ecd16bedd23a8f4bcb9c46bba83ae0a22db0ee) introduced a different question. A consultant can spend another week on a job without changing what the customer has accepted. The [September repositioning](https://github.com/SafetyMP/Professional-Service-Automation/commit/cc19fdc0e16aeff16c5a15ef7dcc1bcdb664ddb6) made timesheets one input to a larger investigation of how a firm turns work into billings.
 
@@ -20,10 +22,19 @@ The register stores money in integer cents. For WD-14, approval A3 covers 35% of
 
 **Reproduce the decision**
 
-Split the $3,000. Raise Jo’s share by $100 and lower Sam’s by $100. Open RD-07, post the example $600 credit and return to the plan. RD-07 still has $1,000 in excess. The $1,900 and $1,100 proposal for WD-14 still fits.
+**[Run the interactive check](https://safetymp.github.io/Professional-Service-Automation/)**
+
+Read the client correction. Split the remaining approval and ask both leads about scope. Move $100 from Sam to Jo and compare the draft order reference with the signed one. In **Technical**, reduce approval by one basis point, or 0.01 percentage points. The same split is $6 over. Restore approval and check that the Finance handoff survives.
+
+<details>
+<summary>Can Finance send any two drafts that add to $3,000?</summary>
+
+The $1,800 and $1,200 split fits the total. In the exercise Sam can substantiate only $1,100. Jo can support $1,900. The signed order reference and scope still matter after the totals agree.
+
+</details>
 
 **What this check establishes**
 
 The calculation verifies headroom. Finance and both owners must confirm which work the agreement covers. No invoice is posted.
 
-[Implementation](https://github.com/SafetyMP/Professional-Service-Automation/blob/d19fd9307519b24beb96239f1b45a94192efcf15/lib/billing/review-register.ts) · [Regression test](https://github.com/SafetyMP/Professional-Service-Automation/blob/d19fd9307519b24beb96239f1b45a94192efcf15/tests/rebill-plan.test.ts) · [Example register](https://github.com/SafetyMP/Professional-Service-Automation/blob/d19fd9307519b24beb96239f1b45a94192efcf15/src/app/case/queue/register.json)
+[Implementation](https://github.com/SafetyMP/Professional-Service-Automation/blob/614a98457baf5361db93e86258a2c922aa3918b2/lib/billing/review-register.ts) · [Regression test](https://github.com/SafetyMP/Professional-Service-Automation/blob/614a98457baf5361db93e86258a2c922aa3918b2/tests/rebill-plan.test.ts) · [Example register](https://github.com/SafetyMP/Professional-Service-Automation/blob/614a98457baf5361db93e86258a2c922aa3918b2/src/app/case/queue/register.json)

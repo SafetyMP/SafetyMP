@@ -10,6 +10,63 @@ In October the [profile asked](https://github.com/SafetyMP/SafetyMP/commit/fe4e3
 
 The [November discussion of AI risk](https://github.com/SafetyMP/SafetyMP/commit/3727fc37d094ba6f1aefc1a239e63c442a4cec8e) gave the second half of that question equal weight. Escalating everything protects a purchasing department from placing an order on the wrong terms. It can also leave a production line waiting for parts. The [business transformation perspective](https://github.com/SafetyMP/SafetyMP/commit/27ac23287e53d336322435da697985310b961e27) takes the next step. Before buying a faster way to complete a task, ask why the organization does it that way.
 
+## Would you fund the next month?
+
+**A fictional investment meeting.** Your plant has one month of analyst time left. Purchasing wants an AI assistant. Finance wants a better way to track changes to cash forecasts. The site manager wants help with shift handoffs. All three sponsors say their teams will save time. You can fund one trial. Which claim would you challenge first?
+
+| Sponsor | What looks promising | Question for the next person |
+| --- | --- | --- |
+| Purchasing | Buyers expect to spend less time checking routine orders. | Can the buyer still stop a commitment after the supplier changes the price? |
+| Finance | Treasury can produce a new forecast before the next call. | Can a second reviewer reconstruct which forecast justified borrowing? |
+| Plant operations | The coordinator can collect reports from both shifts sooner. | Who reopens the review when an operator questions the log? |
+
+<details>
+<summary>Start with purchasing · What would the assistant add?</summary>
+
+The current purchasing system can check an approval again just before placing an order. That is a less expensive proposal to price first. In the [buyer’s case](aps.md), a supplier changes the quote while the approval is still current. A fast approval check alone can miss the changed terms.
+
+Ask the buyer to try the revised rule and the assistant on the same orders, including unanswered supplier requests. Count orders placed on changed terms, valid ones that missed their deadline and time spent investigating. Start with the assistant observing decisions. Give it more authority only if it improves on the rule and the buyer can intervene in time.
+
+</details>
+
+<details>
+<summary>Start with Finance · Which decision can the next reviewer defend?</summary>
+
+Two updates compete to replace the morning forecast. A borrowing decision based on the latest one might be right by chance. In the [funding case](finance.md), changing which forecast the update replaces changes whether the same €18 million figure is usable.
+
+Give a colleague the meeting record and both corrections. Try a checklist first. If the colleague can still cite the wrong source, compare the linked history on unseen examples. Ask the CFO to weigh unsupported borrowing and delayed decisions alongside review time.
+
+</details>
+
+<details>
+<summary>Start with plant operations · Which handoff pays for itself?</summary>
+
+The coordinator already has two names. One crew observed the line while it was idle. Repeating both checks consumes time. Forwarding both misses a needed observation. Try [the shift](ehs.md) and then change the expected workload.
+
+At the illustrative rates, the shared tracker costs $1,400 less at 600 reviews a year. At 1,200, the proposed console costs $1,600 less. The threshold is 880 reviews. Ask the site manager to measure actual volume, missing accounts and time through the final decision. A quicker review that loses a dispute fails the trial.
+
+</details>
+
+**Now change the constraint.** Suppose the buyer can implement the rule next week, Finance can already defend its decisions with a checklist and the plant handles 1,200 reviews. Which trial still has a reason to exist? What if the plant handles only 600? A defensible recommendation can be to keep all three current systems and spend the month improving a handoff.
+
+These are separate simulations. Their numbers cannot be added to estimate a company return.
+
+<details>
+<summary>Fund the plant trial at 1,200 reviews</summary>
+
+The $1,600 difference buys a reason to test the proposal. It leaves little room for extra work. For example, an extra two minutes of supervisor time on each review adds 40 hours a year. If that time costs $40 an hour and is outside the original estimate, the entire advantage disappears.
+
+For the first month, keep the existing process in charge. Give a second coordinator the same cases, including late disputes, and time both people through a defensible decision. Stop if the new process loses a concern. Reprice the work before expanding.
+
+</details>
+
+<details>
+<summary>Keep the tracker at 600 reviews</summary>
+
+Give the analyst a different assignment. Find the last ten cases that came back after sign-off. Ask the next shift which missing fact made them reopen each one. Change the tracker to record who will obtain that fact and when they will return. Compare the next ten cases for overlooked disputes and repeat calls. If a named owner solves the problem, the improvement can survive without a new purchase.
+
+</details>
+
 ## Who gets the time back?
 
 Consider a purchasing department that frees up an hour. The buyer can review the handful of orders whose terms have changed while ordinary orders go through. In a clinic, the same question leads somewhere else. A coordinator can find out why a specialist’s report is missing while leaving completed requests alone. In each case the sponsor has to decide where the time will go, who can act and what result would justify the investment.

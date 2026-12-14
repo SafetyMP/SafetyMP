@@ -1,8 +1,10 @@
 # The price of an early promise
 
-Commerce Reliability Kit · Fictional case · [Try the decision](https://safetymp.github.io/commerce-reliability-kit/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+Commerce Reliability Kit · Fictional case · [Try the decision](https://safetymp.github.io/commerce-reliability-kit/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Mina needs five lamps for tonight’s café opening. At 10:08, the packing team corrects the carton count from five to three. The old count reaches the shop last. If Mina trusts the email waiting in North Quay Lighting’s outbox, she may lose her chance to collect the other two lamps. The shop manager has four drafts to review. Should everyone wait while the team sorts out Mina’s order?
+
+Mina needs five lamps for opening night. A faster notice helps only while she can still change her plans. Try giving her an answer before deciding which other customers should have to wait.
 
 ## How the question changed
 
@@ -26,10 +28,19 @@ The notice check looks for one fulfillment result matching the source and order.
 
 **Reproduce the decision**
 
-Check each order and open Mina’s packing record. Reverse the two messages. The arrival order changes, but the corrected count stays at three and two lamps remain open. Oak House can still receive its own notice.
+**[Run the interactive check](https://safetymp.github.io/commerce-reliability-kit/)**
+
+Ask packing about the missing lamps. Review all four notices. In **Technical evidence**, reverse the carton messages and then remove a page. The corrected quantity survives reversed arrival. The missing page makes the balance unknown. Restore it and return to Jo’s reply.
+
+<details>
+<summary>Does one disputed order justify stopping the entire outbox?</summary>
+
+Oak House has a complete handoff. Holding its notice delays a valid update. Sending all four gives three customers an unsupported promise. The shop can test a rule for handling exceptions without changing every shipment.
+
+</details>
 
 **What this check establishes**
 
 The rule evaluates a captured carrier handoff. It cannot authenticate the original scan or establish delivery to the café.
 
-[Implementation](https://github.com/SafetyMP/commerce-reliability-kit/blob/167a62831f9f696352be308c50364da77ce5435b/packages/core/notice.ts) · [Regression test](https://github.com/SafetyMP/commerce-reliability-kit/blob/167a62831f9f696352be308c50364da77ce5435b/apps/demo/tests/outbox.test.ts) · [Outbox model](https://github.com/SafetyMP/commerce-reliability-kit/blob/167a62831f9f696352be308c50364da77ce5435b/apps/demo/src/outbox.ts)
+[Implementation](https://github.com/SafetyMP/commerce-reliability-kit/blob/9710c7d9f9e849dbf944ef3653224762f6ba3f8c/packages/core/notice.ts) · [Regression test](https://github.com/SafetyMP/commerce-reliability-kit/blob/9710c7d9f9e849dbf944ef3653224762f6ba3f8c/apps/demo/tests/outbox.test.ts) · [Outbox model](https://github.com/SafetyMP/commerce-reliability-kit/blob/9710c7d9f9e849dbf944ef3653224762f6ba3f8c/apps/demo/src/outbox.ts)

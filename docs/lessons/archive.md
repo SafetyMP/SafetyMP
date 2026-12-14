@@ -1,8 +1,10 @@
 # Which package should reach the approver?
 
-Corporate/Site Harness · Fictional case · [Try the archived exercise](../demo-field-guide.md#reviewing-a-changed-release-artifact) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+Corporate/Site Harness · Fictional case · [Try the archived exercise](../demo-field-guide.md#reviewing-a-changed-release-artifact) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Ten minutes remain in a customer’s deployment window. Two packages have the same name. One has changed since testing. If the release manager forwards both, the customer could get an untested change. If the team repeats every check on both, it could lose the window. Which package merits the approver’s time?
+
+A faster release is valuable only when the reviewer can establish what was tested and who checked it.
 
 That fictional choice illustrates a larger question about delegating engineering work. **Who can establish that the work delivered is the work reviewed?** The [first public release](https://github.com/SafetyMP/corporate-site-harness/commit/015f9de53be3115bda2d7a7fcf00690c40aa2f91) separated the people and AI assistants defining acceptance criteria from those implementing changes. A human retained final approval. Separate workspaces made it harder for the assistant writing code to declare its own work finished.
 
@@ -20,7 +22,14 @@ The archived handoff records which checks apply and references the evidence used
 
 **Reproduce the decision**
 
-Compare package A and B with the test record. A needs a fresh check. B has the same displayed fingerprint, so verify the complete digest and the remaining handoff conditions. The tests also cover stale evidence references.
+Compare packages A and B in the written exercise. Check the full fingerprint, which evaluator ran, and whether the handoff is current before sending either package for review.
+
+<details>
+<summary>Change just the evaluator. The fingerprint matches, but only a substitute implementation ran. Would you proceed?</summary>
+
+Hold the handoff. Matching file contents cannot repair a test of the wrong evaluator. Request a check against the actual decision software and verify that the product uses it. A human still owns the release.
+
+</details>
 
 **What this check establishes**
 

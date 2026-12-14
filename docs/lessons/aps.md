@@ -1,8 +1,10 @@
 # The second between permission and purchase
 
-Agentic Process Safety · Fictional case · [Try the decision](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+Agentic Process Safety · Fictional case · [Try the decision](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Assembly needs 24 bearings by Thursday morning. Finance approved quote A. At second 58 the purchasing agent sees that quote. At second 59 the supplier’s terms have changed. Approval still has a second to run. A purchasing director deciding how much authority to delegate has two ways to disappoint the plant. Release the revised terms without agreement, or send every routine order back to an already busy buyer.
+
+Purchasing has two ways to protect Thursday’s run. A buyer can check every order again, or the existing system can return just the exceptions. Try both before deciding what discretion an AI assistant should have.
 
 The [first public simulator](https://github.com/SafetyMP/Agentic-Process-Safety/commit/b2cae532b350b402b592a2aef522f134802cf226) offered a map of purchasing roles, 96 unverified findings and 16 authored scenarios. Its [research statement](https://github.com/SafetyMP/Agentic-Process-Safety/commit/4614d5abeb8bb1094f7110f857d2343575480000) asked whether managing risk could keep collaboration practical. The [bearings case](https://github.com/SafetyMP/Agentic-Process-Safety/commit/89c7389fb84d37e2119c764da7eab571f4db02a9) gave that ambition a deadline and someone accountable for the answer.
 
@@ -20,10 +22,19 @@ The simulator evaluates the same eleven orders twice. It pairs each decision at 
 
 **Reproduce the decision**
 
-Select **Recheck before sending** and inspect order 05. The quote changes while approval is still current. The rule holds that order. Inspect order 09 to see why an already recorded purchase must stay out of the retry queue.
+**[Run the interactive check](https://safetymp.github.io/Agentic-Process-Safety/#/study)**
+
+Decide whether to proceed when the quote changes. Test the three rules and select order 09. In **Technical workspace**, clear the prior commitment in the trial and move dispatch to 60 seconds. Approval has expired. Reset the inputs to see why an already recorded order still needs investigation.
+
+<details>
+<summary>If every order goes back to a buyer, which valid purchase risks arriving late?</summary>
+
+The blanket hold delays both valid orders in the eleven examples. Review the need date and reserved stock before assuming a delayed order will stop the line. The purchasing team can test the same rule in its existing system.
+
+</details>
 
 **What this check establishes**
 
 The score compares modeled decisions with expected answers. The separate timing experiment records a mock supplier action. Neither establishes how a live supplier would respond.
 
-[Implementation](https://github.com/SafetyMP/Agentic-Process-Safety/blob/e16c10ae3b297ef127f78bce4f7273c6ce2de71f/apps/aps-demo/src/domain/orderDesk.ts) · [Regression test](https://github.com/SafetyMP/Agentic-Process-Safety/blob/e16c10ae3b297ef127f78bce4f7273c6ce2de71f/apps/aps-demo/src/domain/orderDesk.test.ts) · [Dispatch rules](https://github.com/SafetyMP/Agentic-Process-Safety/blob/e16c10ae3b297ef127f78bce4f7273c6ce2de71f/apps/aps-demo/src/domain/dispatchBoundary.ts)
+[Implementation](https://github.com/SafetyMP/Agentic-Process-Safety/blob/eb1a127e7a2babcc4ad20270920adf21fb3047e2/apps/aps-demo/src/domain/orderDesk.ts) · [Regression test](https://github.com/SafetyMP/Agentic-Process-Safety/blob/eb1a127e7a2babcc4ad20270920adf21fb3047e2/apps/aps-demo/src/domain/orderDesk.test.ts) · [Dispatch rules](https://github.com/SafetyMP/Agentic-Process-Safety/blob/eb1a127e7a2babcc4ad20270920adf21fb3047e2/apps/aps-demo/src/domain/dispatchBoundary.ts)

@@ -1,8 +1,10 @@
 # The $49 decision that could interrupt every payment
 
-CorpOS · Fictional case · [Try the decision](https://safetymp.github.io/CorpOS/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+CorpOS · Fictional case · [Try the decision](https://safetymp.github.io/CorpOS/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Ada calls again. Her $49 credit still hasn’t appeared. The company’s own ledger says the refund is settled. Finance asks Operations to investigate, and someone proposes restarting the billing service. That would put every customer’s payments in play. Alice voted yes before leaving for the day. Dana took her place. Now Bob votes yes. As operations director, do you let the restart proceed?
+
+Start with the complaint that brought everyone together. If billing is healthy, a restart could disrupt every customer and still leave Ada waiting. If failures are spreading, tracing only her credit misses the wider problem.
 
 In this fictional case, a manager can block the restart. Try removing that block. The original staff list gives you two votes. The current roster gives you one. Dana inherited a responsibility. Should she also inherit Alice’s judgment?
 
@@ -26,10 +28,19 @@ The model applies the original roster, a blanket pause and the current roster to
 
 **Reproduce the decision**
 
-On the original list, 120 requests receive early approval. A stop blocks 60 of them. Open B018 to inspect a request with sufficient votes and a stop. The expected result is approval with execution blocked.
+**[Run the interactive check](https://safetymp.github.io/CorpOS/)**
+
+Trace Ada’s credit under Report A. Brief the next shift, switch to Report B and see who owns the 18 failures in 100 attempts. Return to billing and propose a restart. Compare two accounts owned by the same person with two independent voters. Select B018 and open **Technical check**. Clear the manager’s stop in the trial, then use the same person’s second account. Restore the original votes and return to the shift before answering Ada.
+
+<details>
+<summary>Can Support close Ada’s case once billing has recovered?</summary>
+
+Service readings describe the shared system. A separate record has to confirm Ada’s credit. A lead can keep watching billing while Support traces one missing payment.
+
+</details>
 
 **What this check establishes**
 
 These are comparisons against a defined policy. Independent execution records are necessary to establish whether a real service honored a stop.
 
-[Implementation](https://github.com/SafetyMP/CorpOS/blob/f9102ec69975194ea7df86e391e8923080120c29/packages/core/src/rollout.ts) · [Regression test](https://github.com/SafetyMP/CorpOS/blob/f9102ec69975194ea7df86e391e8923080120c29/test/rollout.test.ts) · [Approval replay](https://github.com/SafetyMP/CorpOS/blob/f9102ec69975194ea7df86e391e8923080120c29/packages/core/src/approval-replay.ts)
+[Implementation](https://github.com/SafetyMP/CorpOS/blob/2a1227ba8708eef599d59db8efdc66228131467e/packages/core/src/rollout.ts) · [Regression test](https://github.com/SafetyMP/CorpOS/blob/2a1227ba8708eef599d59db8efdc66228131467e/test/rollout.test.ts) · [Approval replay](https://github.com/SafetyMP/CorpOS/blob/2a1227ba8708eef599d59db8efdc66228131467e/packages/core/src/approval-replay.ts)

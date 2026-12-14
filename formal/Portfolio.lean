@@ -55,7 +55,7 @@ def technicalSection (body repo : String) : Bool := Id.run do
   let root := "https://github.com/SafetyMP/" ++ repo ++ "/blob/"
   let rev := ((source.drop root.length).toString.splitOn "/").head!
   return labeledTargets body "Technical breakdown" == ["#technical-breakdown"] &&
-    detail.contains "**Reproduce the decision**" &&
+    detail.contains "**Reproduce the decision**" && detail.contains "<summary>" && detail.contains "</details>" &&
     detail.contains "**What this check establishes**" &&
     rev.length == 40 && rev.toList.all (fun c => c.isDigit || ('a' ≤ c && c ≤ 'f')) &&
     source.startsWith (root ++ rev ++ "/") && test.startsWith (root ++ rev ++ "/") &&
@@ -94,8 +94,12 @@ def checkCase (inventory : List Entry) (caseText : String) : IO String := do
   require (technicalSection body repo) (title ++ " needs a technical section and distinct source and test links at the same revision")
   let expectedLink := if entry.archived then "../demo-field-guide.md#reviewing-a-changed-release-artifact"
     else demos.head!
+  let trial := labeledTargets body "Run the interactive check"
+  let expectedTrial := if entry.archived then [] else [expectedLink]
+  require (trial == expectedTrial && body.contains "[Investment meeting](README.md#would-you-fund-the-next-month)")
+    (title ++ " must connect the technical trial and the investment meeting")
   require ((targets body).filter (fun u => u.startsWith "https://safetymp.github.io/" ||
-      u.startsWith "../demo-field-guide.md#") == [expectedLink])
+      u.startsWith "../demo-field-guide.md#") == [expectedLink] ++ expectedTrial)
     (title ++ " must open its own case from the story")
   require ((targets body).any (·.startsWith ("https://github.com/SafetyMP/" ++ repo ++ "/commit/")))
     (title ++ " needs a primary source from its project history")
@@ -138,6 +142,9 @@ def main (args : List String) : IO Unit := do
   let cases ← ((guide.splitOn "\n## ").drop 1).mapM (checkCase inventory)
   let stories := (targets guide).filter (fun u => u.startsWith "lessons/" && u.endsWith ".md" && u != "lessons/README.md")
   let index ← IO.FS.readFile "docs/lessons/README.md"
+  require (index.contains "## Would you fund the next month?" &&
+    index.contains "How do organizations turn new technology into operating capability without losing control of execution?")
+    "Preserve the investment case and its published operating question"
   let entries := String.intercalate "\n" ((index.splitOn "\n").filter (·.startsWith "- ["))
   let chapters := ((targets entries).filter (fun u => u.endsWith ".md" && !u.contains "/")).map ("lessons/" ++ ·)
   require (exactRoutes chapters stories && stories.length == cases.length)

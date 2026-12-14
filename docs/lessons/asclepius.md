@@ -1,8 +1,10 @@
 # Three messages and one call the next shift can skip
 
-Asclepius · Fictional case · [Try the decision](https://safetymp.github.io/Asclepius/) · [Technical breakdown](#technical-breakdown) · [All stories](README.md)
+Asclepius · Fictional case · [Try the decision](https://safetymp.github.io/Asclepius/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 At 10:16, Cedar tells Willow Teaching Clinic that Maya’s appointment is scheduled. At 10:24 a signed report arrives, with the right name and the wrong referral. At 15:40 a second signed letter cites the current request. Maya never attended.
+
+Clearing names from the call list can look like progress. A supervisor needs to know whether staff can recognize the right letter on a case they have never seen.
 
 Which message lets the coordinator take a call off tomorrow’s list? In this fictional shift, the last letter satisfies the exercise’s receipt rule. The clinician still owns follow-up. Filing the morning letter would hide an unanswered request. Waiting for a completed visit would leave someone chasing a document already on file.
 
@@ -26,10 +28,19 @@ The shift combines the document type, the full referral reference and the coordi
 
 **Reproduce the decision**
 
-Keep the first two messages open. File the third letter. The coaching note should show no unsupported receipts and no missed reports. File the second letter on a replay to see the cost of matching the name alone.
+**[Run the interactive check](https://safetymp.github.io/Asclepius/)**
+
+In **Technical · Test the filing rule**, change the message to a consultant report. Then change the request it identifies. Watch the filing decision change. Restore the message, finish Maya’s shift and try Nora’s two letters before choosing how to supervise the next intake.
+
+<details>
+<summary>If a visit fell through, must the coordinator keep calling for a report?</summary>
+
+A matching written reply can describe a missed visit. Recording receipt stops the search for that letter. The clinician still owns the next step with the patient.
+
+</details>
 
 **What this check establishes**
 
 This is an educational rule for the supplied documents. It cannot determine clinical adequacy, completed care or real delivery.
 
-[Implementation](https://github.com/SafetyMP/Asclepius/blob/8203df7e4632abf4f51d5c17e12077a4eefa848d/web/src/app/referral-review/shift.tsx) · [Regression test](https://github.com/SafetyMP/Asclepius/blob/8203df7e4632abf4f51d5c17e12077a4eefa848d/web/tests/e2e/shift-practice.spec.ts) · [Filing rule in Lean](https://github.com/SafetyMP/Asclepius/blob/8203df7e4632abf4f51d5c17e12077a4eefa848d/web/formal/Filing.lean)
+[Implementation](https://github.com/SafetyMP/Asclepius/blob/f13eaf8bcee06cf92d77263966dcf8c5b8514374/web/src/app/referral-review/shift.tsx) · [Regression test](https://github.com/SafetyMP/Asclepius/blob/f13eaf8bcee06cf92d77263966dcf8c5b8514374/web/tests/e2e/shift-practice.spec.ts) · [Filing rule in Lean](https://github.com/SafetyMP/Asclepius/blob/f13eaf8bcee06cf92d77263966dcf8c5b8514374/web/formal/Filing.lean)
