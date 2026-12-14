@@ -1,8 +1,10 @@
 # Would two more identifiers help anyone finish the work?
 
-Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [All stories](README.md)
+Healthcare Data Exchange · Fictional case · [Try the decision](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Anna has agreed to three uses of her record. A European research coordinator needs a birth date to check an age requirement. A US clinician wants to check a name against a list. The exchange director has a backlog and a tempting compromise. Leave the name out of the US packet and send the two identifiers the rules allow. The clinician could compare record numbers. Would that settle the name match?
+
+Start with the job each team has to finish. A large packet may expose unnecessary details. A smaller one may leave the recipient unable to do the work.
 
 In the fictional disclosure queue, reviewing each request prepares three fields and supports one of three tasks. The compromise increases the total to five fields across packets. It still supports just one complete task. A dashboard rewarding fields delivered would count progress. The team with the unresolved name would still be waiting.
 
@@ -23,3 +25,26 @@ The exercise itself exposed a failure in the handoff. In one browser tab, a revi
 Have the requester specify the task, the steward justify each field and the receiving team confirm whether it could finish. Compare this process with a checklist on identical unseen fictional requests. Fund a pilot only if it reduces unnecessary fields or avoidable holds without reducing task completion or increasing review time.
 
 The simulation counts field coverage. It cannot observe completed work, establish legal authority or transmit a patient record.
+
+## Technical breakdown
+
+For each requester and purpose the browser compares the proposed packet with the fields permitted by the synthetic decision. It scores a task only when the required fields are covered. The preview is derived from the active decision and selected fields, and resets when the request context changes.
+
+**Reproduce the decision**
+
+**[Run the interactive check](https://safetymp.github.io/Healthcare-Data-Exchange/)**
+
+Prepare only the number and type for DX-105, and leave out Anna’s name. Return the request to the steward, then include the birth date and confirm age before the deadline. Withdraw research permission. In **Technical**, reverse permission in the trial. Compare three prepared details with the empty original. Reset and switch to the clinician’s request to see what including the name would do.
+
+<details>
+<summary>Should the director count fields shared as a measure of value?</summary>
+
+Two identifiers support matching. The research task needs the birth date as well. Count the tasks that can be completed within permission, the requests still waiting and any disclosures outside the agreement.
+
+</details>
+
+**What this check establishes**
+
+The browser models which fields could be prepared. Actual transmission, recipient use and the connected gateway require separate evidence.
+
+[Implementation](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/src/components/clinical/decision-room.tsx) · [Regression test](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/tests/e2e/decision-room.spec.ts) · [Field preview](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/0862fe3522f98879fec8761e0a72274149a1fdf2/web/src/components/clinical/case-evidence.tsx)

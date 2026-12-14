@@ -1,8 +1,10 @@
 # Two crews, one job and a disputed release
 
-FidusGate · Fictional case · [Try the decision](https://safetymp.github.io/FidusGate/#/case) · [All stories](README.md)
+FidusGate · Fictional case · [Try the decision](https://safetymp.github.io/FidusGate/#/case) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 Two crews are heading to the same customer. A dispatcher catches the booking error by phone. Tonight’s software update could prevent a repeat, but it also changes the permissions of the AI assistant that helps write software. A teammate says the assistant had permission to change those rules. The signed record says the request was denied.
+
+Dispatchers can call both crews today. A scheduling fix could save that work tomorrow. The release lead needs a way to separate the useful change from a change to who has authority.
 
 Maya owns the release. Waiting keeps dispatchers calling crews through another shift. Shipping could put a disputed change into service. Then a second reviewer approves the latest version. Has that settled the matter? What if an independent record shows the denied request actually ran?
 
@@ -17,3 +19,26 @@ A business should be able to challenge an automated action and reconstruct who h
 ## A decision for the sponsor
 
 Give reviewers the same fictional disputes with and without the structured handoff. Count unsupported accusations, missed contradictions and time to assign the right owner. Drop the pilot if reviewers get faster by overlooking contradictions. This exercise provides no measured labor savings, proof of authorship or permission to ship.
+
+## Technical breakdown
+
+The reviewer matches the repository, change number, revision, path and request ID. A review of an earlier revision cannot cover the new one. The permission decision and the execution journal answer separate questions. A matching action after denial calls for investigation.
+
+**Reproduce the decision**
+
+**[Run the interactive check](https://safetymp.github.io/FidusGate/#/case)**
+
+Check the unrelated request and then FG-1048. In **Technical · Inspect signatures**, compare the forwarded copy with the original denial. Return to dispatch and choose a crew. Follow the timing through the call to the affected customer.
+
+<details>
+<summary>Does a denial establish that the assistant did nothing?</summary>
+
+The decision records permission. A separate observation of execution can contradict it. Keep the rule change under review, investigate the records and ask for the scheduling change separately.
+
+</details>
+
+**What this check establishes**
+
+The example reconstructs a fictional request. A denial alone cannot establish what ran, and evidence that something ran cannot identify its author without further records.
+
+[Implementation](https://github.com/SafetyMP/FidusGate/blob/edc52b5a6680a24bc951d16e0d0ab76a980102fb/apps/admin-dashboard/src/demo/release-review/review.ts) · [Regression test](https://github.com/SafetyMP/FidusGate/blob/edc52b5a6680a24bc951d16e0d0ab76a980102fb/apps/admin-dashboard/src/demo/release-review/BusinessCase.test.tsx) · [Case inputs](https://github.com/SafetyMP/FidusGate/blob/edc52b5a6680a24bc951d16e0d0ab76a980102fb/apps/admin-dashboard/src/demo/release-review/maya.ts)

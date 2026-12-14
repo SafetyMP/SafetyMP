@@ -1,8 +1,10 @@
 # What the CFO knew at 10:00
 
-Financial Digital Twin · Fictional case · [Try the decision](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [All stories](README.md)
+Financial Digital Twin · Fictional case · [Try the decision](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [Technical breakdown](#technical-breakdown) · [Investment meeting](README.md#would-you-fund-the-next-month) · [All stories](README.md)
 
 At 10:00, Northstar Bank’s CFO sees an €8 million gap. The bank expects €100 million in net outflows over 30 days of stress and has €92 million available. At 10:05 Treasury cuts the estimate to €92 million. Two minutes later another file says €110 million.
+
+A forecast that refreshes faster can leave the next reviewer less certain. The test is whether Treasury can revise a figure without losing the basis for an earlier decision.
 
 What should the CFO hear before arranging funding? Borrowing against the higher figure could add needless interest. Counting on the lower one could leave payments uncovered.
 
@@ -20,4 +22,27 @@ A useful twin lets a second reviewer reconstruct what the first reviewer could r
 
 The Basel Committee emphasizes [reconciling risk reports with source data](https://www.bis.org/publications/201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting.pdf#page=18) and treats [intraday liquidity separately](https://www.bis.org/publications/201304-standards-monitoring-tools-intraday-liquidity-management.pdf#page=7). This simplified exercise establishes neither regulatory compliance nor the ability to settle a payment today.
 
-Give two teams equivalent cases in alternating order. Compare their usual spreadsheet with the exported review. Count unsupported figures, valid updates unnecessarily withheld and minutes to recover the original brief. A tool that merely makes reviewers withhold every number fails that test.
+Give two teams equivalent cases in alternating order. Compare their usual spreadsheet with the in-browser review. Count unsupported figures, valid updates unnecessarily withheld and minutes to recover the original brief. A tool that merely makes reviewers withhold every number fails that test.
+
+## Technical breakdown
+
+The model keeps the meeting snapshot and a separate list of corrections. Each correction identifies the forecast it replaces through its supersedes field. Two competing replacements leave the current figure unresolved. A single supported sequence allows the reviewer to compute the positive difference between projected outflows and available funds.
+
+**Reproduce the decision**
+
+**[Run the interactive check](https://safetymp.github.io/Financial-Digital-Twin-Compliance/)**
+
+In the competing forecast case, choose €18m and ask the next reviewer to cite the 10:07 update. Open **Technical** and compare 10:00, 10:05 and 10:07. Coverage moves from 92% to 100% and then becomes unresolved. Return to the briefing and change which forecast the second update replaces. Try borrowing €18 million. Then test who can issue a correction and how many reviews would justify the investment.
+
+<details>
+<summary>Should the CFO always use the last arrival?</summary>
+
+Two forecasts point to the original. Their order of arrival cannot decide which replaces the other. Once the later forecast explicitly replaces the first update, the €18 million gap has a defensible source. Preserve the original €8 million meeting record.
+
+</details>
+
+**What this check establishes**
+
+This illustrates revision history for a synthetic stress forecast. The calculation cannot establish present settlement capacity or authorize a borrowing decision.
+
+[Implementation](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/c8ca14adf635198172ffd6bfb4202934eeab6a42/apps/governance-console/src/lib/funding-brief.ts) · [Regression test](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/c8ca14adf635198172ffd6bfb4202934eeab6a42/apps/governance-console/src/lib/funding-brief.test.ts) · [Review logic](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/c8ca14adf635198172ffd6bfb4202934eeab6a42/apps/governance-console/src/lib/treasury-review.ts)
