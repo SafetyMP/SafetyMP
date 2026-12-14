@@ -48,7 +48,7 @@ Try the same eleven orders under three rules. Then reserve stock and see whether
 
 Track purchases on the wrong terms, valid orders that miss their need date and duplicate commitments. Compare the assistant with a buyer using the same rule.
 
-[Published demo](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical guide](https://github.com/SafetyMP/Agentic-Process-Safety/blob/main/docs/DISPATCH_BOUNDARY_EVALUATION.md) · [Opening screen](demo-previews/Agentic-Process-Safety.jpg) · [Latest release](https://github.com/SafetyMP/Agentic-Process-Safety/releases/latest)
+[Published demo](https://safetymp.github.io/Agentic-Process-Safety/#/study) · [Technical guide](https://github.com/SafetyMP/Agentic-Process-Safety/blob/main/docs/reference/DISPATCH_BOUNDARY_EVALUATION.md) · [Opening screen](demo-previews/Agentic-Process-Safety.jpg) · [Latest release](https://github.com/SafetyMP/Agentic-Process-Safety/releases/latest)
 
 ## Preparing a client invoice
 
@@ -80,7 +80,7 @@ The bank keeps a working copy of its funding position. Go back to the meeting, t
 
 Compare the working history with a checklist. Track unsupported figures, valid corrections held back and time to reconstruct the original decision. A funding gap is exposure, not savings.
 
-[Published demo](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [Technical guide](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/main/docs/LIQUIDITY-CORRECTION-REVIEW.md) · [Opening screen](demo-previews/Financial-Digital-Twin-Compliance.jpg) · [Latest release](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/releases/latest)
+[Published demo](https://safetymp.github.io/Financial-Digital-Twin-Compliance/) · [Technical guide](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/blob/main/docs/product/liquidity-correction.md) · [Opening screen](demo-previews/Financial-Digital-Twin-Compliance.jpg) · [Latest release](https://github.com/SafetyMP/Financial-Digital-Twin-Compliance/releases/latest)
 
 ## Checking a change to the leave portal
 
@@ -112,7 +112,7 @@ Make the calls, then follow a late dispute through a fresh review. Change the nu
 
 Count repeated calls and concerns left without an owner. Time the work through the last review. Site staff retain responsibility for the actual repair.
 
-[Published demo](https://safetymp.github.io/Autonomous-EHS-Management/) · [Technical guide](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/github-pages-demo.md) · [Opening screen](demo-previews/Autonomous-EHS-Management.jpg) · [Latest release](https://github.com/SafetyMP/Autonomous-EHS-Management/releases/latest)
+[Published demo](https://safetymp.github.io/Autonomous-EHS-Management/) · [Technical guide](https://github.com/SafetyMP/Autonomous-EHS-Management/blob/main/docs/engineering/github-pages-demo.md) · [Opening screen](demo-previews/Autonomous-EHS-Management.jpg) · [Latest release](https://github.com/SafetyMP/Autonomous-EHS-Management/releases/latest)
 
 ## Tracking a specialist’s reply
 
@@ -144,7 +144,7 @@ Try a checklist, then change how long the exchange takes. Try the receiving team
 
 Count tasks completed within permission, avoidable delays and disclosures outside the agreement. A justified refusal can be the right outcome.
 
-[Published demo](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical guide](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/main/docs/exchange-operations.md) · [Opening screen](demo-previews/Healthcare-Data-Exchange.jpg) · [Latest release](https://github.com/SafetyMP/Healthcare-Data-Exchange/releases/latest)
+[Published demo](https://safetymp.github.io/Healthcare-Data-Exchange/) · [Technical guide](https://github.com/SafetyMP/Healthcare-Data-Exchange/blob/main/docs/operations/exchange-operations.md) · [Opening screen](demo-previews/Healthcare-Data-Exchange.jpg) · [Latest release](https://github.com/SafetyMP/Healthcare-Data-Exchange/releases/latest)
 
 ## Verifying a withdrawal at the gateway
 
@@ -192,7 +192,7 @@ Compare reusing previous replies with reviewing all of them. Change the evidence
 
 Count missed corrections, unnecessary reviews and staff time. A supported reply tells the customer what was approved. The customer still needs evidence of what its drivers received.
 
-[Published demo](https://safetymp.github.io/SOC-2/) · [Technical guide](https://github.com/SafetyMP/SOC-2/blob/main/docs/release-evidence.md) · [Opening screen](demo-previews/SOC-2.jpg) · [Latest release](https://github.com/SafetyMP/SOC-2/releases/latest)
+[Published demo](https://safetymp.github.io/SOC-2/) · [Technical guide](https://github.com/SafetyMP/SOC-2/blob/main/docs/guides/release-evidence.md) · [Opening screen](demo-previews/SOC-2.jpg) · [Latest release](https://github.com/SafetyMP/SOC-2/releases/latest)
 
 ## Investigating a disputed tool decision
 

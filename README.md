@@ -6,6 +6,8 @@ I build in public to explore how technology can improve the way organizations wo
 
 ## Choose a demo
 
+Each fictional case puts you in charge of a decision. Choose **Technical** inside a demo for the code and tests.
+
 **Operations and AI**
 
 - [Purchasing · Which orders can an AI buyer place?](https://safetymp.github.io/Agentic-Process-Safety/#/study) · APS
